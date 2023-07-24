@@ -1,5 +1,3 @@
-# To Run SAFER:
-
 ### 1) Download the latest version of SAFER from the repository.
 ### 2) Download (if needed) R (and Rstudio, if you want).  
 NOTE: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is 4.2.2 (2022-10-31).
