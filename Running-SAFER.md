@@ -1,10 +1,10 @@
-To Run SAFER:
+*To Run SAFER:
 
-1) Download the latest version of SAFER from the repository.
-2) Download (if needed) R (and Rstudio, if you want).  
+***1) Download the latest version of SAFER from the repository.
+***2) Download (if needed) R (and Rstudio, if you want).  
 NOTE: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is 4.2.2 (2022-10-31).
-3) Open Terminal and type ‘R’, or open Rstudio (this will start R). 
-3) Build the package by typing 
+***3) Open Terminal and type ‘R’, or open Rstudio (this will start R). 
+***4) Build the package by typing 
 ```
 devtools::document(‘../GitHub/SAFER')
 ```
@@ -12,7 +12,8 @@ Note: change the filepath to your local clone of the repository
 Note: if warnings suggest running an rm() command on a function, execute those and repeat (1)
 You should see the following output:
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
-4) Open param_template.yaml
+
+***5) Open param_template.yaml
 - check to make sure tmp.dir is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set tmp.dir to `…/Documents/current_run`. 
 	- check that the study parameters are correct
 	- check the following are set to full filepaths on your machine:
@@ -35,7 +36,7 @@ Note: If not enough features are found, try the following (in order):
 If half.window is too small, peak pairs may be getting missed, but if it is opened too wide, computational demands increase and inter-peak relationships may be captured. In general, the maximum expected J-coupling observed in a multiplet should be a good starting place, and this parameter shouldn’t affect too much as this is just a seed for STORM. The noise.percentile may also be too low (too strict). This should be near the top of this graph (here, set to 0.95):
 <img width="139" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/48ba8a7b-2a94-41da-bd38-148e6d5f55dd">More on this in the [FSE description](https://github.com/EBI-Metabolights/SAFER/wiki/How-FSE-works). As a last effort, you could lower either r.cutoff for STORM if the dataset is inherently very misaligned. Note that this will decrease the specificity of features, however, as it is a STOCSY threshold. You may need more samples to get misaligned features. 
 
-5) Run the pipeline:
+***6) Run the pipeline:
 ```
 pipeline(params_loc = '…/param_template.yaml')
 ```
