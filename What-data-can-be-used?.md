@@ -14,7 +14,7 @@ Distinct 1H1D NMR experiment types we were able to convert from Metabolights:
 |  3 | pulsecal | 1970 | 
 |  4 | noesygppr1d | 1901 | 
 |  5 | cpmgpr1d.comp | 1453 | 
-|  6 | <NA> | 876 | 
+|  6 | NA | 876 | 
 |  7 | noesygppr1d.comp | 638 | 
 |  8 | ledbpgppr2s1d.comp | 476 | 
 |  9 | zgpr | 409 | 
