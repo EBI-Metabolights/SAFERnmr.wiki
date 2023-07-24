@@ -11,6 +11,7 @@ devtools::document(‘../GitHub/SAFER')
 Note: change the filepath to your local clone of the repository
 Note: if warnings suggest running an rm() command on a function, execute those and repeat (1)
 You should see the following output:
+
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
 
 ### 5) Open param_template.yaml
@@ -34,7 +35,10 @@ Note: If not enough features are found, try the following (in order):
 2) raise the noise.percentile to ~ .99, or 
 3) lower the r.cutoff to as little as ~ 0.6. 
 If half.window is too small, peak pairs may be getting missed, but if it is opened too wide, computational demands increase and inter-peak relationships may be captured. In general, the maximum expected J-coupling observed in a multiplet should be a good starting place, and this parameter shouldn’t affect too much as this is just a seed for STORM. The noise.percentile may also be too low (too strict). This should be near the top of this graph (here, set to 0.95):
-<img width="139" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/48ba8a7b-2a94-41da-bd38-148e6d5f55dd">More on this in the [FSE description](https://github.com/EBI-Metabolights/SAFER/wiki/How-FSE-works). As a last effort, you could lower either r.cutoff for STORM if the dataset is inherently very misaligned. Note that this will decrease the specificity of features, however, as it is a STOCSY threshold. You may need more samples to get misaligned features. 
+
+<img width="139" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/48ba8a7b-2a94-41da-bd38-148e6d5f55dd">
+
+More on this in the [FSE description](https://github.com/EBI-Metabolights/SAFER/wiki/How-FSE-works). As a last effort, you could lower either r.cutoff for STORM if the dataset is inherently very misaligned. Note that this will decrease the specificity of features, however, as it is a STOCSY threshold. You may need more samples to get misaligned features. 
 
 ### 6) Run the pipeline:
 ```
