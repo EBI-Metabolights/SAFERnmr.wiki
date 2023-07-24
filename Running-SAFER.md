@@ -47,5 +47,7 @@ pipeline(params_loc = '…/param_template.yaml')
 Note: change the filepath to match the params.yaml file you modified above! This will be copied to the tmp.dir, so it can be anywhere on your machine. 
 
 You should see the pipeline log scripts begin to print, starting with the FSE module:
+
  <img width="324" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/a42d7987-8a2a-4f17-80c9-870622a90cc6">
+
 That’s it! For the average 250-spectrum x 130K points dataset, about 2-10K features will be generated. Expected runtime is ~ 1h on 50 cores.
