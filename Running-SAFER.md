@@ -5,23 +5,23 @@ To Run SAFER:
 NOTE: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is 4.2.2 (2022-10-31).
 3) Open Terminal and type ‘R’, or open Rstudio (this will start R). 
 3) Build the package by typing 
-'''
+```
 devtools::document(‘../GitHub/SAFER')
-'''
+```
 Note: change the filepath to your local clone of the repository
 Note: if warnings suggest running an rm() command on a function, execute those and repeat (1)
 You should see the following output:
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
 4) Open param_template.yaml
-- check to make sure tmp.dir is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in ‘…/Documents’ called ‘current_run’. Set tmp.dir to ‘…/Documents/current_run’. 
+- check to make sure tmp.dir is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set tmp.dir to `…/Documents/current_run`. 
 	- check that the study parameters are correct
 	- check the following are set to full filepaths on your machine:
-		- '…/lib.info.RDS'
+		- `…/lib.info.RDS`
 this file can be obtained from: http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/gissmo_lib.info.RDS 
-		- '…/lib.data.RDS'
+		- `…/lib.data.RDS`
 this file should match your dataset spectrometer frequency as closely as possible, and can be pulled from our list of GISSMO slices here:
 http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/ 
-		- '…/spectral.matrix.RDS'
+		- `…/spectral.matrix.RDS`
 Options for this include:
 1) supply your own spectral matrix (see [specifications]())
 2) pull from MetaboLights via a study page
@@ -36,9 +36,9 @@ If half.window is too small, peak pairs may be getting missed, but if it is open
 <img width="139" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/48ba8a7b-2a94-41da-bd38-148e6d5f55dd">More on this in the [FSE description](https://github.com/EBI-Metabolights/SAFER/wiki/How-FSE-works). As a last effort, you could lower either r.cutoff for STORM if the dataset is inherently very misaligned. Note that this will decrease the specificity of features, however, as it is a STOCSY threshold. You may need more samples to get misaligned features. 
 
 5) Run the pipeline:
-'''
+```
 pipeline(params_loc = '…/param_template.yaml')
-'''
+```
 Note: change the filepath to match the params.yaml file you modified above! This will be copied to the tmp.dir, so it can be anywhere on your machine. 
 
 You should see the pipeline log scripts begin to print, starting with the FSE module:
