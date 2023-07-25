@@ -7,6 +7,8 @@ First and foremost your HPC environment needs to be have access to R. Secondly, 
 ### Notes
  The amount of compute resources you'd want to provision is based entirely on the size of the dataset you intend to run. There is an exponential relationship between the size of the input spectral matrix and the amount of memory required to process it in SAFER. This is not necessarily inferred from the size of the matrix file itself.
 
+The overhead on the installation of the tool and its dependencies is low. Deleting the installation between runs will somewhat obviously increase the run time. Memory profiling is recommended, as it is possible to have extreme values in the config file that will cause gargantuan memory leaks. If you do find your self hitting out of memory issues, check the config file first and foremost, referring back to the examples provided in this wiki.
+
 Make sure your config file is correct! It will save files where it's told, even if the relevant fields in the config file are blank.
 
 ## Running on LSF
