@@ -28,17 +28,13 @@ There are two ways you could do this:
 	</details>
  
 
-4) Click 'Clone Repository'. 
-    You'll see this pop up:
+4) Click 'Clone Repository'. Select `URL`:
 
 	<details>
 
 	<summary>show example</summary>
 	 <img width="493" alt="clone_4" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/203b282d-9c7e-4694-8fcb-29c91b913b82">
 	</details>
-
-
-    select URL, then you'll see this:
 
 	<details>
 
