@@ -28,7 +28,8 @@ There are two ways you could do this:
 	</details>
  
 
-4) Click 'Clone Repository'. You'll see this pop up:
+4) Click 'Clone Repository'. 
+    You'll see this pop up:
 
 	<details>
 
