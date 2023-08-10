@@ -9,17 +9,13 @@ accessing data
    These are the results files from a recent run on an unaligned dataset, which can be 
    found here (in case you want that as well):
 
-  <details>
-  
-  <summary>demo data links</summary>
-  [study page](https://www.ebi.ac.uk/metabolights/editor/MTBLS1)
-  
-  [spectral matrix](http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
-  (auto-generated spectral matrix file extracted from processed data from MTBLS1)
-  
-  
-  </details>
- 
+<details>
+
+<summary>demo data links</summary>
+[study page](https://www.ebi.ac.uk/metabolights/editor/MTBLS1)
+[spectral matrix](http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
+(auto-generated spectral matrix file extracted from processed data from MTBLS1)
+</details>
 
    Downloading and expanding to your `Downloads` folder is fine. If on a Mac, you can copy the filepath by selecting the expanded file and pressing Cmd-Opt-C. Keep that copied. 
 
