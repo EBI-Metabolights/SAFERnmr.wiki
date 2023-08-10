@@ -1,14 +1,15 @@
-### 1) Download the latest version of SAFER from the repository.
-### 2) Download (if needed) R (and Rstudio, if you want).  
-NOTE: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is 4.2.2 (2022-10-31).
-### 3) Open Terminal and type ‘R’, or open Rstudio (this will start R). 
-### 4) Build the package by typing 
-```
-devtools::document(‘../GitHub/SAFER')
-```
-Note: change the filepath to your local clone of the repository
-Note: if warnings suggest running an rm() command on a function, execute those and repeat (1)
-You should see the following output:
+# Steps for the SAFER annotation pipeline:
+
+ 1) Make sure you have gone through the [setup steps](https://github.com/EBI-Metabolights/SAFER/wiki/Setup)
+ 2) Pull the latest version of SAFER from the main branch.
+ 3) Open Terminal and type ‘R’, or open Rstudio (this will start R). 
+ 4) Build the package by typing 
+
+    devtools::document(‘../GitHub/SAFER')
+
+    _Note: change the filepath to your local clone of the repository_
+    _Note: if warnings suggest running an rm() command on a function, execute those and repeat (1)_
+    _You should see the following output:_
 
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
 
