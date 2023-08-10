@@ -34,13 +34,14 @@ There are two ways you could do this:
 
 	<summary>show example</summary>
 	 <img width="493" alt="clone_4" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/203b282d-9c7e-4694-8fcb-29c91b913b82">
-	</details>
+	
+        </details>
  
 	<details>
 
-	<summary>show exam
+	<summary>show example</summary>
 	 <img width="491" alt="clone_5" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/0c54317d-476c-464a-b177-3d46a0051c59">
-ple</summary>
+
 	</details>
 
 
