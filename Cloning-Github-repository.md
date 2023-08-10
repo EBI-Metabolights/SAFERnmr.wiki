@@ -5,7 +5,7 @@ Intended for those who don't usually work with Github
 There are two ways you could do this:
 
 
-## The SAFER way 😇 
+The SAFER way 😇 
 
     ### 1) Install [Github Desktop](https://desktop.github.com/). Set up Github through desktop. I have a `Github` directory in in my `Documents` folder, and usually mount my repositories there. 
 
