@@ -1,3 +1,7 @@
-Here's where you can find lots of information about SAFER, the ideas behind it, and how it can be used to enhance your NMR workflows. 
+# Welcome to the SAFER Wiki
 
-To start, try: [Running SAFER](https://github.com/EBI-Metabolights/SAFER/wiki/Running-SAFER)
+Here's where you can find lots of information about SAFER, the ideas behind it, and how it can be used to enhance annotation and reusability in your NMR workflows. 
+
+If you want to run locally:
+
+[Running SAFER](https://github.com/EBI-Metabolights/SAFER/wiki/Running-SAFER)
