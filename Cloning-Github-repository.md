@@ -7,17 +7,17 @@ There are two ways you could do this:
 
 ## The SAFER way 😇 
 
-    1) Install [Github Desktop](https://desktop.github.com/)
+    ### 1) Install [Github Desktop](https://desktop.github.com/)
     Set up Github through desktop. I have a `Github` directory in in my `Documents` folder, and usually mount my repositories there. 
     
-    2) In the Github Desktop App, you should see something like this in the top left corner:
+    ### 2) In the Github Desktop App, you should see something like this in the top left corner:
       <img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
 
-    3) Click the Add button there
+    ### 3) Click the Add button there
  
       <img width="444" alt="clone_3" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/58289a09-c4b9-4cad-be25-99d8c77f441b">
 
-    4) Click 'Clone Repository'. You'll see this pop up:
+    ### 4) Click 'Clone Repository'. You'll see this pop up:
 
       <img width="493" alt="clone_4" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/203b282d-9c7e-4694-8fcb-29c91b913b82">
 
