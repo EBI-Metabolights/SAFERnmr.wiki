@@ -5,18 +5,22 @@ accessing data
 
 # To Browse MTBLS1 Demo Results using R Shiny app: 
 
-3) Download and expand the demo data here: https://drive.google.com/file/d/1cBw8ZyY703Z1S5httWJ_J7OStgMZPOnQ/view?usp=sharing  
+1) Download and expand the demo data here: https://drive.google.com/file/d/1cBw8ZyY703Z1S5httWJ_J7OStgMZPOnQ/view?usp=sharing  
    These are the results files from a recent run on an unaligned dataset, which can be 
    found here (in case you want that as well):
- 
-   https://www.ebi.ac.uk/metabolights/editor/MTBLS1, with the spectral matrix available here:
+	<details>
+
+	<summary>demo data links</summary>
+	    https://www.ebi.ac.uk/metabolights/editor/MTBLS1, with the spectral matrix available here:
    http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS 
    ^ This is an auto-generated spectral matrix file extracted from processed data from MTBLS1
+	</details>
+ 
 
    Downloading and expanding to your `Downloads` folder is fine. If on a Mac, you can copy the filepath by selecting the expanded file and pressing Cmd-Opt-C. Keep that copied. 
 
   
-Run this to start the app (replacing the path to the expanded results directory):
+2) Run this to start the app (replacing the path to the expanded results directory):
 
    `browse_evidence('path_you_copied')` # e.g. '/Users/mjudge/Downloads/mtbls1_demo'
 
