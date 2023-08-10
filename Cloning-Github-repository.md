@@ -45,15 +45,15 @@ There are two ways you could do this:
     mean, but either is fine for our purposes. 
 
     Take note of where this repo is mounted. You can find this information by right-clicking the `Current Repository' button on the top left 
-    corner (where we started) and clicking `Reveal in Finder` (on a Mac):
+    corner (where we started) and clicking `Reveal in Finder` (on a Mac): 
 
       <img width="779" alt="clone_reveal_finder" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/a62c4811-f895-4e5d-8ec8-331429123549">
      
     which will open a Finder window in that location. 
+
       <img width="725" alt="clone_reveal_2" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/8e0e8048-2763-4de4-9e68-97c95b28eeb3">
 
-    On a Mac, you can then use `Cmd-Option-C` to copy the filepath of the folder 
-   (e.g. `/Users/mjudge/Documents/GitHub/SAFER` in my case). This will be useful for [pipeline setup](https://github.com/EBI-Metabolights/SAFER/wiki/Setup) later on, and we'll refer to it as `path_to_SAFER_repo_clone`
+    On a Mac, you can then use `Cmd-Option-C` to copy the filepath of the folder (e.g. `/Users/mjudge/Documents/GitHub/SAFER` in my case). This will be useful for [pipeline setup](https://github.com/EBI-Metabolights/SAFER/wiki/Setup) later on, and we'll refer to it as `path_to_SAFER_repo_clone`
 
 That's it! Feel free to get in touch if this doesn't work for you - and feel free to modify as you like, create forks, etc. if you want to develop off of what we've done. 
     
