@@ -9,7 +9,7 @@ There are two ways you could do this:
 
     ### 1) Install [Github Desktop](https://desktop.github.com/)
     Set up Github through desktop. I have a `Github` directory in in my `Documents` folder, and usually mount my repositories there. 
-    
+
     ### 2) In the Github Desktop App, you should see something like this in the top left corner:
       <img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
 
