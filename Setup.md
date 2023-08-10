@@ -18,6 +18,6 @@
 
        `devtools::document('path_to_SAFER_repo_clone')` # e.g. '/Users/mjudge/Documents/GitHub/icl_nmr_R'
 
-        *Note*: you'll have to do this every time your restart R or SAFER functions won't be available 
+    *Note*: you'll have to do this every time your restart R or SAFER functions won't be available 
 
   Now you should be able to use the SAFER functions and pipeline! 
