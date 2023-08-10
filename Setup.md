@@ -10,13 +10,13 @@
 
     In the command window, enter:
 
-       `install.packages('devtools')` 
+       install.packages('devtools')
 
     *Note*: you can skip this if you already have `devtools` installed
 
 4) Run this to build the package locally (basically like using a library() call):
 
-       `devtools::document('path_to_SAFER_repo_clone')` # e.g. '/Users/mjudge/Documents/GitHub/icl_nmr_R'
+       devtools::document('path_to_SAFER_repo_clone') # e.g. '/Users/mjudge/Documents/GitHub/icl_nmr_R'
 
     *Note*: you'll have to do this every time your restart R or SAFER functions won't be available 
 
