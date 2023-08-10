@@ -1,0 +1,23 @@
+# Setup:
+
+1) Ensure you have R and Rstudio installed - shiny needs these to run.
+2) Clone or download the [SAFER github repo](github.com/EBI-Metabolights/SAFER) from the main branch. 
+    - [Need help?](https://github.com/EBI-Metabolights/SAFER/wiki/Cloning-Github-repository) 
+    - most functions won't be needed for this demo, but it comes as a package
+    - keep track of where the clone lives on your machine (we'll refer to it as `path_to_SAFER_repo_clone`)
+
+3) Start Rstudio and install devtools: 
+
+    In the command window, enter:
+
+       `install.packages('devtools')` 
+
+    *Note*: you can skip this if you already have `devtools` installed
+
+4) Run this to build the package locally (basically like using a library() call):
+
+       `devtools::document('path_to_SAFER_repo_clone')` # e.g. '/Users/mjudge/Documents/GitHub/icl_nmr_R'
+
+        *Note*: you'll have to do this every time your restart R or SAFER functions won't be available 
+
+  Now you should be able to use the SAFER functions and pipeline! 
