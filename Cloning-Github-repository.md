@@ -1,6 +1,7 @@
 # How to clone SAFER as a repository
 
-Intended for those who don't usually work with Github
+Intended for those who don't usually work with Github. 
+**These are intended to be super specific instructions because Github is super useful but also a little confusing to get started with.**
 
 There are two ways you could do this:
 
@@ -11,11 +12,11 @@ There are two ways you could do this:
 
 2) In the Github Desktop App, you should see something like this in the top left corner:
 
-<details>
+   <details>
 
-<summary>show example</summary>
- <img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
-</details>
+   <summary>show example</summary>
+    <img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
+   </details>
 
 
 3) Click the Add button there
