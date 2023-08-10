@@ -41,8 +41,9 @@ select URL, then you'll see this:
 
 	<details>
 
-	<summary>show example</summary>
-	 <img width="491" alt="clone_5" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/271dca8c-e3ea-40e0-a6e4-5f20d84c8b31">
+	<summary>show exam
+	 <img width="491" alt="clone_5" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/0c54317d-476c-464a-b177-3d46a0051c59">
+ple</summary>
 	</details>
 
 
