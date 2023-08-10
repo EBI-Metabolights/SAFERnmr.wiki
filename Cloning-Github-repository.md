@@ -1,7 +1,7 @@
 # How to clone SAFER as a repository
 
 Intended for those who don't usually work with Github. 
-**These are intended to be super specific instructions because Github is super useful but also a little confusing to get started with.**
+_These are intended to be super specific instructions because Github is super useful but also a little confusing to get started with.**_
 
 There are two ways you could do this:
 
