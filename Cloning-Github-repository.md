@@ -14,7 +14,7 @@ There are two ways you could do this:
 <details>
 
 <summary>screenshot</summary>
-<img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
+ <img width="278" alt="clone_1" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ccb8dff5-8585-4843-9e5c-1f3f8f1f3d76">
 </details>
 
 
