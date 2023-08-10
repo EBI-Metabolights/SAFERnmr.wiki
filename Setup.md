@@ -18,7 +18,7 @@ _Note: You can skip to (4) if you've already done (1-3) before on your machine._
 
     *Note*: you can skip this if you already have `devtools` installed
 
-4) Run this to build the package locally (basically like using a library() call):
+4) Run this to build the package locally (basically like using a `library()` call):
 
        devtools::document('path_to_SAFER_repo_clone') # e.g. '/Users/mjudge/Documents/GitHub/icl_nmr_R'
 
