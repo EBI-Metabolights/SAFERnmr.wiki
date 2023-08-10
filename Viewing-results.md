@@ -12,11 +12,11 @@ accessing data
 <details>
 
 <summary>demo data links</summary>
-         [study page](https://www.ebi.ac.uk/metabolights/editor/MTBLS1)
+[study page](https://www.ebi.ac.uk/metabolights/editor/MTBLS1)
 
-          [spectral matrix](http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
+[spectral matrix](http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
 
-          (auto-generated spectral matrix file extracted from processed data from MTBLS1)
+(auto-generated spectral matrix file extracted from processed data from MTBLS1)
 </details>
  
 
