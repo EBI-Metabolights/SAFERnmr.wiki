@@ -3,7 +3,7 @@
 _Note: You can skip to (4) if you've already done (1-3) before on your machine._
 
 1) Ensure you have R and [Rstudio](https://posit.co/products/open-source/rstudio/) installed - shiny needs these to run.
-    _Note: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is `4.2.2 (2022-10-31)`._
+     _Note: Rstudio updates can trigger a version change in R. The latest version of R I’ve tested on is `4.2.2 (2022-10-31)`._
 
 2) Clone or download the [SAFER github repo](github.com/EBI-Metabolights/SAFER) from the main branch. 
     - [Need help?](https://github.com/EBI-Metabolights/SAFER/wiki/Cloning-Github-repository) 
