@@ -11,12 +11,14 @@ accessing data
 
 	<details>
 
-	<summary>demo data links</summary>
-	[study page](https://www.ebi.ac.uk/metabolights/editor/MTBLS1)
+	<summary>Demo study page</summary>
+	 https://www.ebi.ac.uk/metabolights/editor/MTBLS1
+	</details>
 
-	[spectral matrix](http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
-	(auto-generated spectral matrix file extracted from processed data from MTBLS1)
+	<details>
 
+	<summary>spectral matrix (auto-generated spectral matrix file extracted from processed data from MTBLS1)</summary>
+        http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_nmrML_missing_spectralMatrix.RDS)
 	</details>
 
    Downloading and expanding to your `Downloads` folder is fine. If on a Mac, you can copy the filepath by selecting the expanded file and pressing Cmd-Opt-C. Keep that copied. 
