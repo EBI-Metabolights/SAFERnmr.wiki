@@ -35,7 +35,7 @@ There are two ways you could do this:
 	<summary>show example</summary>
 	 <img width="493" alt="clone_4" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/203b282d-9c7e-4694-8fcb-29c91b913b82">
 	</details>
-
+ 
 	<details>
 
 	<summary>show exam
