@@ -37,7 +37,7 @@ There are two ways you could do this:
 	</details>
 
 
-select URL, then you'll see this:
+    select URL, then you'll see this:
 
 	<details>
 
