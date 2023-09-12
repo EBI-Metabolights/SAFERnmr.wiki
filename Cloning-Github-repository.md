@@ -104,7 +104,7 @@ which will open a Finder window in that location.
 That's it! Feel free to get in touch if this doesn't work for you - and feel free to modify as you like, create forks, etc. if you want to develop off of what we've done. 
 
 
-## The quick-and-dirty
+## The quick-and-dirty way
 (seriously, not recommended, but if you can't be bothered with Github, it's possible)
 Beware: you won't receive any updates to the code.
 
