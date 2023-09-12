@@ -8,7 +8,7 @@ as well as basic processing steps such as:
 -	some form of chemical shift referencing/calibration (ideally to TSP or DSS, although chemical shift tolerance can be set quite high to account for others)
 -	baseline correction, if necessary (the degree to which this is important is still being explored)
 -	solvent regions and end regions do not need to be removed
--	rough normalization – do NOT use scaled data. 
+-	rough normalization – do NOT use scaled data. Calculations include mean-centering when appropriate.
 -	remove NA values and check for columns of all-zero values. Fill with noise if need be. 
 
 The spectral matrix provided to SAFER should be an .RDS file containing a matrix, the first row of which is the vector of chemical shift (ppm) values corresponding to each spectral point (the columns of the matrix). Each additional row is the spectral intensity values for a sample.
