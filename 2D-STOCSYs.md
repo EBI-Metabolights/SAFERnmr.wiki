@@ -1,1 +1,12 @@
-stuff
+So why not just do a STOCSY on all spectral points? Then, we could apply a local or global cutoff and statistically associate all spectral points in a molecule with each other! Well, that’s been tried a few times, and this amounts to 2D STOCSY:
+
+<img width="182" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ef93241f-859d-46aa-afc5-dceb8b6cf312">
+<img width="282" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/e5ddc1fa-5338-470e-a3ce-00a55ff0ca1c">
+<img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/6c338892-4964-4d4b-8217-d6bf707af108">
+
+A small region (~650 points) of a 2D STOCSY (lower panel) corresponding to a spectral region with peaks (upper panel) containing citrate peaks. This one has been row-normalized; thus it won’t appear symmetrical about the diagonal. Lower right panel shows what the STOCSY result would be for each row, where the driver is indicated with a blue (down) arrow. 
+ 
+How do you interpret this?
+The diagonal contains the darkest points. It’s so thin here that it’s hard to see, but this is the correlation of each point with itself and equals 1 by definition. Each row is the STOCSY with the point on the diagonal. Look at the citrate peaks about ¼ way across from the left. It’s tempting to see the three diagonal lines as a triplet of some sort – but it is actually a doublet, where one resonance is the driver, then the other is the driver. Moving up the diagonal, we see a strong diagonal (indicating a larger resonance) and two strong lines which are half the length of the diagonal. These trace out the boundaries of the resonances in the citrate peak. Interestingly, halfway through the line on the diagonal, the peak flips. This indicates that the spectral point belonging to the diagonal is now the citrate resonance on the right. If the resonances are far enough away, the diagonal-off-diagnonal pair would be separated completely. What you see in the rightmost part of the matrix in those columns are less-stable, weaker correlations with peaks on the rightmost part of the spectral matrix there.
+
+This is great, but it’s a big task to compute this 130K x 130K correlation matrix across n samples. Realistically, we only have to compute half of it, and the vast majority of the resulting matrix isn’t useful. However, suppose we only want to extract features from the same peak, not the entire spectral signal. For this, we only need a small window about the diagonal - a few hundred spectral points should be enough to capture most intra-peak resonances. We can stack these slices (NA’s from edges in white) in a similar matrix:
