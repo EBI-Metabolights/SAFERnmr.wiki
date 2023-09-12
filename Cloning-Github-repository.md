@@ -6,7 +6,7 @@ _These are intended to be super specific instructions because Github is super us
 There are two ways you could do this:
 
 
-## The 'safer' way 😇 
+## The 'safer' way
 
 1) Install [Github Desktop](https://desktop.github.com/). Set up Github through desktop. I have a `Github` directory in in my `Documents` folder, and usually mount my repositories there. 
 
@@ -104,9 +104,9 @@ which will open a Finder window in that location.
 That's it! Feel free to get in touch if this doesn't work for you - and feel free to modify as you like, create forks, etc. if you want to develop off of what we've done. 
 
 
-## And then there is the rogue way 😈 
+## The quick-and-dirty
 (seriously, not recommended, but if you can't be bothered with Github, it's possible)
-Beware: you won't receive any updates to the code, and any changes you make are on you.
+Beware: you won't receive any updates to the code.
 
 1) Go to the [SAFER Github page](https://github.com/EBI-Metabolights/SAFER).
 
