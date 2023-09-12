@@ -1,8 +1,6 @@
 So why not just do a STOCSY on all spectral points? Then, we could apply a local or global cutoff and statistically associate all spectral points in a molecule with each other! Well, that’s been tried a few times, and this amounts to 2D STOCSY:
 
-<img width="182" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/ef93241f-859d-46aa-afc5-dceb8b6cf312">
-<img width="282" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/e5ddc1fa-5338-470e-a3ce-00a55ff0ca1c">
-<img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/6c338892-4964-4d4b-8217-d6bf707af108">
+<img width="683" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/199b3e04-8389-441e-8215-b2c36bce99ef">
 
 A small region (~650 points) of a 2D STOCSY (lower panel) corresponding to a spectral region with peaks (upper panel) containing citrate peaks. This one has been row-normalized; thus it won’t appear symmetrical about the diagonal. Lower right panel shows what the STOCSY result would be for each row, where the driver is indicated with a blue (down) arrow. 
  
