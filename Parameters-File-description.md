@@ -1,19 +1,19 @@
 <details>
 <summary>dirs</summary>
 <blockquote>
-<details>
+ <details>
 <summary>temp</summary>
-<blockquote>
-/Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
-</blockquote>
-</details>
+ <blockquote>
+  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>lib</summary>
-<blockquote>
-/nfs/production/odonovan/nmr_staging/gissmo_ref<br>
-</blockquote>
-</details>
+ <blockquote>
+  /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -21,19 +21,19 @@
 <details>
 <summary>study</summary>
 <blockquote>
-<details>
+ <details>
 <summary>id</summary>
-<blockquote>
-MTBLS1<br>
-</blockquote>
-</details>
+ <blockquote>
+  MTBLS1<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>spectrometer.frequency</summary>
-<blockquote>
-700<br>
-</blockquote>
-</details>
+ <blockquote>
+  700<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -41,19 +41,19 @@ MTBLS1<br>
 <details>
 <summary>files</summary>
 <blockquote>
-<details>
+ <details>
 <summary>spectral.matrix</summary>
-<blockquote>
-/nfs/production/odonovan/nmr_staging/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS<br>
-</blockquote>
-</details>
+ <blockquote>
+  /nfs/production/odonovan/nmr_staging/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>lib.data</summary>
-<blockquote>
-/nfs/production/odonovan/nmr_staging/gissmo_ref/data.list_700MHz.RDS<br>
-</blockquote>
-</details>
+ <blockquote>
+  /nfs/production/odonovan/nmr_staging/gissmo_ref/data.list_700MHz.RDS<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -61,32 +61,32 @@ MTBLS1<br>
 <details>
 <summary>corrpockets</summary>
 <blockquote>
-<details>
+ <details>
 <summary>half.window</summary>
-<blockquote>
-0.06<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.06<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>noise.percentile</summary>
-<blockquote>
-0.99<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.99<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>only.region.between</summary>
-<blockquote>
-</blockquote>
-</details>
+ <blockquote>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>rcutoff</summary>
-<blockquote>
-0.5<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.5<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -94,33 +94,33 @@ MTBLS1<br>
 <details>
 <summary>storm</summary>
 <blockquote>
-<details>
+ <details>
 <summary>correlation.r.cutoff</summary>
-<blockquote>
-0.7<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.7<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>q</summary>
-<blockquote>
-0.01<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.01<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>b</summary>
-<blockquote>
-1.5<br>
-</blockquote>
-</details>
+ <blockquote>
+  1.5<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>number.of.plots</summary>
-<blockquote>
-250<br>
-</blockquote>
-</details>
+ <blockquote>
+  250<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -128,95 +128,95 @@ MTBLS1<br>
 <details>
 <summary>tina</summary>
 <blockquote>
-<details>
+ <details>
 <summary>bounds</summary>
-<blockquote>
--1<br>
-11<br>
-</blockquote>
-</details>
+ <blockquote>
+  -1<br>
+  11<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>min.subset</summary>
-<blockquote>
-5<br>
-</blockquote>
-</details>
+ <blockquote>
+  5<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>prom.ratio</summary>
-<blockquote>
-0.3<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.3<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>do.clustering</summary>
-<blockquote>
-FALSE<br>
-</blockquote>
-</details>
+ <blockquote>
+  FALSE<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>clustering</summary>
-<blockquote>
-<details>
+ <blockquote>
+  <details>
 <summary>max.eps</summary>
-<blockquote>
-50<br>
-</blockquote>
-</details>
+  <blockquote>
+   50<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>minPts</summary>
-<blockquote>
-2<br>
-</blockquote>
-</details>
+  <blockquote>
+   2<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>eps.stepsize</summary>
-<blockquote>
-0.01<br>
-</blockquote>
-</details>
+  <blockquote>
+   0.01<br>
+  </blockquote>
+  </details>
 
-</blockquote>
-</details>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>plots</summary>
-<blockquote>
-<details>
+ <blockquote>
+  <details>
 <summary>max.plots</summary>
-<blockquote>
-600<br>
-</blockquote>
-</details>
+  <blockquote>
+   600<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>filtered.out</summary>
-<blockquote>
-TRUE<br>
-</blockquote>
-</details>
+  <blockquote>
+   TRUE<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>filtered.features</summary>
-<blockquote>
-TRUE<br>
-</blockquote>
-</details>
+  <blockquote>
+   TRUE<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>cleaned.clusters</summary>
-<blockquote>
-TRUE<br>
-</blockquote>
-</details>
+  <blockquote>
+   TRUE<br>
+  </blockquote>
+  </details>
 
-</blockquote>
-</details>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -224,74 +224,74 @@ TRUE<br>
 <details>
 <summary>matching</summary>
 <blockquote>
-<details>
+ <details>
 <summary>cluster.profile</summary>
-<blockquote>
-representative.feature<br>
-</blockquote>
-</details>
+ <blockquote>
+  representative.feature<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>ref.sig.SD.cutoff</summary>
-<blockquote>
-0.01<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.01<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>max.hits</summary>
-<blockquote>
-5<br>
-</blockquote>
-</details>
+ <blockquote>
+  5<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>r.thresh</summary>
-<blockquote>
-0.8<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.8<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>p.thresh</summary>
-<blockquote>
-0.01<br>
-</blockquote>
-</details>
+ <blockquote>
+  0.01<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>filtering</summary>
-<blockquote>
-<details>
+ <blockquote>
+  <details>
 <summary>res.area.threshold</summary>
-<blockquote>
-0.25<br>
-</blockquote>
-</details>
+  <blockquote>
+   0.25<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>ppm.tol</summary>
-<blockquote>
-0.1<br>
-</blockquote>
-</details>
+  <blockquote>
+   0.1<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>max.backfits</summary>
-<blockquote>
-1e+08<br>
-</blockquote>
-</details>
+  <blockquote>
+   1e+08<br>
+  </blockquote>
+  </details>
 
-<details>
+  <details>
 <summary>select</summary>
-<blockquote>
-random<br>
-</blockquote>
-</details>
+  <blockquote>
+   random<br>
+  </blockquote>
+  </details>
 
-</blockquote>
-</details>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -299,19 +299,19 @@ random<br>
 <details>
 <summary>par</summary>
 <blockquote>
-<details>
+ <details>
 <summary>ncores</summary>
-<blockquote>
-48<br>
-</blockquote>
-</details>
+ <blockquote>
+  48<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>type</summary>
-<blockquote>
-FORK<br>
-</blockquote>
-</details>
+ <blockquote>
+  FORK<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -319,12 +319,12 @@ FORK<br>
 <details>
 <summary>galaxy</summary>
 <blockquote>
-<details>
+ <details>
 <summary>enabled</summary>
-<blockquote>
-FALSE<br>
-</blockquote>
-</details>
+ <blockquote>
+  FALSE<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
@@ -332,26 +332,26 @@ FALSE<br>
 <details>
 <summary>debug</summary>
 <blockquote>
-<details>
+ <details>
 <summary>enabled</summary>
-<blockquote>
-FALSE<br>
-</blockquote>
-</details>
+ <blockquote>
+  FALSE<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>throttle_features</summary>
-<blockquote>
-100<br>
-</blockquote>
-</details>
+ <blockquote>
+  100<br>
+ </blockquote>
+ </details>
 
-<details>
+ <details>
 <summary>all.outputs</summary>
-<blockquote>
-TRUE<br>
-</blockquote>
-</details>
+ <blockquote>
+  TRUE<br>
+ </blockquote>
+ </details>
 
 </blockquote>
 </details>
