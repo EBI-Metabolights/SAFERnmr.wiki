@@ -151,9 +151,11 @@
   <summary>description</summary>
   <blockquote>
    only run corrpocketpairs on this region (e.g. c(-1, 11) - not necessary, but only protofeatures in this region will be STORM'd<br>
-   these can be written on one line as ```!expr c(-1, 11)```, or on two in this form:<br>
-   ```- -1```<br>
-   ```- 11```<br>
+   these can be written on one line as<br>
+    !expr c(-1, 11)<br>
+   or on two in this form:<br>
+    - -1<br>
+    - 11<br>
   </blockquote>
   </details>
  </blockquote>
