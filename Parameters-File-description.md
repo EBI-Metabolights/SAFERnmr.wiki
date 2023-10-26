@@ -68,12 +68,16 @@ _Note: yaml format has some requirements:_
 	max.eps: 50
 	minPts: 2
 	eps.stepsize: 0.01
-* plots:
-	max.plots: 600
-	filtered.out: yes
-	filtered.features: yes
-	cleaned.clusters: yes
-
+ <details>
+ <summary>plots:</summary>
+ 
+  * max.plots: 600
+  * filtered.out: yes
+  * filtered.features: yes
+  * cleaned.clusters: yes
+	
+ </details>
+ 
 </details>
 
 <details>
@@ -118,3 +122,4 @@ _Note: yaml format has some requirements:_
 * all.outputs: yes
 
 </details>
+    
