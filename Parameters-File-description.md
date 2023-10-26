@@ -8,7 +8,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   Local temp directory, where the timestamped run directory will be created. If the last part of this path doesn't exist, it will be created.<br>
   </blockquote>
   </details>
  </blockquote>
@@ -21,7 +21,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   The local directory from where reference library files are stored.<br>
   </blockquote>
   </details>
  </blockquote>
@@ -30,7 +30,7 @@
  <details>
  <summary>description</summary>
  <blockquote>
-  description<br>
+  Top-level filepaths for the pipeline.<br>
  </blockquote>
  </details>
 </blockquote>
@@ -46,7 +46,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   This is the study ID (e.g. Metabolights study ID).<br>
   </blockquote>
   </details>
  </blockquote>
@@ -59,7 +59,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   What spectrometer frequency were the spectra acquired at in MHz?<br>
   </blockquote>
   </details>
  </blockquote>
@@ -68,7 +68,7 @@
  <details>
  <summary>description</summary>
  <blockquote>
-  description<br>
+  These are details about the study being analyzed - necessary for indexing results, but not checked if running locally.<br>
  </blockquote>
  </details>
 </blockquote>
@@ -84,7 +84,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   Filepath to the .RDS spectral matrix file being used. On Galaxy, this can be uploaded or selected. See [specifications](https://github.com/EBI-Metabolights/SAFER-NMR/wiki/Data-processing)<br>
   </blockquote>
   </details>
  </blockquote>
@@ -97,7 +97,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   Library reference spectra files. See [specifications](https://github.com/EBI-Metabolights/SAFER-NMR/wiki/Reference-Library-Data)<br>
   </blockquote>
   </details>
  </blockquote>
@@ -106,7 +106,7 @@
  <details>
  <summary>description</summary>
  <blockquote>
-  description<br>
+  File information for pipeline inputs<br>
  </blockquote>
  </details>
 </blockquote>
@@ -147,7 +147,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   Region cutoff for which corrpockets (protofeatures) will be STORM'd<br>
   </blockquote>
   </details>
  </blockquote>
@@ -160,7 +160,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   Pearson correlation coefficient (r) cutoff for considering correlation peaks in protofeature extraction. <br>
   </blockquote>
   </details>
  </blockquote>
@@ -169,7 +169,7 @@
  <details>
  <summary>description</summary>
  <blockquote>
-  description<br>
+  Protofeature generation parameters. These can be set relatively permissively. See [algorithm details](https://github.com/EBI-Metabolights/SAFER-NMR/wiki/How-FSE-works)<br>
  </blockquote>
  </details>
 </blockquote>
