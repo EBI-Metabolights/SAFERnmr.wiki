@@ -13,12 +13,24 @@ _Note: yaml format has some requirements:_
 
 <details>
 <summary>dirs:</summary>
-  temp: /Users/mjudge/Documents/SAFERstuff/safer_runs/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
-  lib: /Users/mjudge/Documents/SAFERstuff/library_files
+
+* temp: /Users/mjudge/Documents/SAFERstuff/safer_runs/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
+* lib: /Users/mjudge/Documents/SAFERstuff/library_files
+
 </details>
 
 <details>
 <summary>study:</summary>
-  id: MTBLS395
-  spectrometer.frequency: 600.0
-<summary>dirs:</summary>
+
+* id: MTBLS395
+* spectrometer.frequency: 600.0
+
+<details>
+
+<details>
+<summary>files:</summary>
+
+* spectral.matrix: /Users/mjudge/Documents/SAFERstuff/spectral_matrices/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
+* lib.data: /Users/mjudge/Documents/SAFERstuff/library_files/data.list_600MHz.RDS
+  
+<details>
