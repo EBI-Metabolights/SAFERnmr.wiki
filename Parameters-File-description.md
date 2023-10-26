@@ -1,64 +1,69 @@
 <details>
-<summary> tina </summary>
+  <summary> root </summary>
   <blockquote>
-  
     <details>
-    <summary> bounds </summary>
+      <summary> bin </summary>
       <blockquote>
-        - -1.0
-        - 11.0
+        <details>
+          <summary> nest1 </summary>
+          <blockquote>
+            a
+            b
+            c
+          </blockquote>
+        </details>
+        <details>
+          <summary> nest2 </summary>
+          <blockquote>
+            a
+            b
+            c
+          </blockquote>
+        </details>
+        file1
+        file2
+        file3
       </blockquote>
     </details>
-    
     <details>
-    <summary> min.subset </summary>
+      <summary> boot </summary>
       <blockquote>
-        5
+        x
+        y
+        z
       </blockquote>
     </details>
-
     <details>
-    <summary> prom.ratio </summary>
+      <summary> dev </summary>
       <blockquote>
-        0.3
+        p
+        q
+        r
       </blockquote>
     </details>
-
     <details>
-    <summary> do.clustering </summary>
+      <summary> etc </summary>
       <blockquote>
-        no
+        e
+        t
+        c
       </blockquote>
     </details>
-
     <details>
-    <summary> clustering </summary>
+      <summary> home </summary>
       <blockquote>
-      
-		<details>
-		<summary> max.eps </summary>
-		  <blockquote>
-			50
-		  </blockquote>
-		</details>
-		
-		<details>
-		<summary> minPts </summary>
-		  <blockquote>
-			2
-		  </blockquote>
-		</details>
-		
-		<details>
-		<summary> eps.stepsize </summary>
-		  <blockquote>
-			0.01
-		  </blockquote>
-		</details>
-        
-        
+        me
+        you
+        everyone
       </blockquote>
     </details>
-    
+    <details>
+      <summary> lib </summary>
+      <blockquote>
+        lib
+        er
+        ate
+      </blockquote>
+    </details>
   </blockquote>
 </details>
