@@ -6,10 +6,10 @@ A primary reason that annotation is difficult is that it is unclear at which lev
 
 Here are some 'levels' at which this could be done:
 * full-resolution spectrum, element-by-element
- * very detailed
- * zero information loss
- * too specific to be practical
- * alignment issue
+ ** very detailed
+ ** zero information loss
+ ** too specific to be practical
+ ** alignment issue
 * picked peak (resonance) maxima
  * easily computed features
  * very low data size
