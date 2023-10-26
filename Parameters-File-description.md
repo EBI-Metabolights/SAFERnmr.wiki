@@ -25,7 +25,7 @@ _Note: yaml format has some requirements:_
 * id: MTBLS395
 * spectrometer.frequency: 600.0
 
-<details>
+</details>
 
 <details>
 <summary>files:</summary>
@@ -33,4 +33,4 @@ _Note: yaml format has some requirements:_
 * spectral.matrix: /Users/mjudge/Documents/SAFERstuff/spectral_matrices/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
 * lib.data: /Users/mjudge/Documents/SAFERstuff/library_files/data.list_600MHz.RDS
   
-<details>
+</details>
