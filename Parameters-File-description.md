@@ -75,3 +75,46 @@ _Note: yaml format has some requirements:_
 	cleaned.clusters: yes
 
 </details>
+
+<details>
+<summary>matching:</summary>
+
+* cluster.profile: representative.feature
+* ref.sig.SD.cutoff: 0.01
+* max.hits: 5
+* r.thresh: 0.8
+* p.thresh: 0.01
+* filtering:
+	res.area.threshold: 0.25
+	ppm.tol: 0.1
+	max.backfits: 5.0e+07
+	select: random
+    
+</details>
+    
+<details>
+<summary>par:</summary>
+
+
+* ncores: 48.0
+* type: FORK
+    
+</details>
+    
+  
+<details>
+<summary>galaxy:</summary>
+
+* enabled: no
+    
+</details>
+    
+  
+<details>
+<summary>debug:</summary>
+
+* enabled: no
+* throttle_features: 100
+* all.outputs: yes
+
+</details>
