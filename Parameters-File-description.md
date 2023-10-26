@@ -1,15 +1,14 @@
 <details>
-  <summary> root </summary>
+  <summary> pars </summary>
   <blockquote>
     <details>
-      <summary> bin </summary>
+      <summary> tina </summary>
       <blockquote>
         <details>
-          <summary> nest1 </summary>
+          <summary> bounds </summary>
           <blockquote>
-            a
-            b
-            c
+            - -1.0
+            - 11.0
           </blockquote>
         </details>
         <details>
