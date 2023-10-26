@@ -4,7 +4,7 @@
         * each space following a newline indicates nesting (or a sub-heading)
         * alpha characters followed by colon and non-whitespace characters indicate name-value pairs 
         * the file should end in a newline (no spaces)
-        * two or more elements can be passed to a single param and interpreted as a vector, see e.g. tina: bounds
+        * two or more elements can be passed to a single param and interpreted as a vector, see e.g. tina: bounds_
 
 <details>
 <summary>dirs:</summary>
