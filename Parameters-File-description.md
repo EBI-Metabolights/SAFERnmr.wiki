@@ -1,4 +1,8 @@
-# You'll need the following fields in a .yaml file: 
+## What the parameter file does:
+
+The parameter file stores your parameter settings and passes them in a systematic format (yaml) to the pipeline for use by all the different functions. It also lets us index all the SAFER runs we've done by their parameter sets. The names of the parameters should match SAFER parameter names exactly, and the inputs are interpreted and checked by the valid_pars() function, which, in some cases, might modify a parameter if needed for formatting. Warnings are printed to the log/terminal if the function detects any parameter values out of the ordinary, and will attempt to assign basic params if possible and not present.
+
+## You'll need the following fields in a .yaml file: 
     _Note: yaml format has some requirements:
         * alpha characters followed by colon indicate a heading
         * each space following a newline indicates nesting (or a sub-heading)
