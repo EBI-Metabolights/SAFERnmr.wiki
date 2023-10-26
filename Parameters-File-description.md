@@ -4,7 +4,7 @@
  <details>
  <summary>temp</summary>
  <blockquote>
-  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
+  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new<br>
   <details>
   <summary>description</summary>
   <blockquote>
@@ -122,7 +122,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   1/2 initial tolerance for resonance pairs; this is in PPM<br>
   </blockquote>
   </details>
  </blockquote>
@@ -135,7 +135,7 @@
   <details>
   <summary>description</summary>
   <blockquote>
-   description<br>
+   type of noise cutoff; higher is looser (more noise). <br>
   </blockquote>
   </details>
  </blockquote>
@@ -144,10 +144,16 @@
  <details>
  <summary>only.region.between</summary>
  <blockquote>
+  - -1.0 <br>
+  - 11.0 <br>
+
   <details>
   <summary>description</summary>
   <blockquote>
-   Region cutoff for which corrpockets (protofeatures) will be STORM'd<br>
+   only run corrpocketpairs on this region (e.g. c(-1, 11) - not necessary, but only protofeatures in this region will be STORM'd<br>
+   these can be written on one line as ``!expr c(-1, 11)``, or on two in this form:<br>
+   `- -1`<br>
+   `- 11`<br>
   </blockquote>
   </details>
  </blockquote>
