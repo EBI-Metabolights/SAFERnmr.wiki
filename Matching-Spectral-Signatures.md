@@ -6,22 +6,22 @@ A primary reason that annotation is difficult is that it is unclear at which lev
 
 Here are some 'levels' at which this could be done:
 * full-resolution spectrum, element-by-element
- ** very detailed
- ** zero information loss
- ** too specific to be practical
- ** alignment issue
+  * very detailed
+  * zero information loss
+  * too specific to be practical
+  * alignment issue
 * picked peak (resonance) maxima
- * easily computed features
- * very low data size
- * efficient matching algorithms (Hungarian linear assignment) and scoring (Jaccard)
- * not very specific (features only distinguished by chemical shift axis position)
- * alignment issue
+  * easily computed features
+  * very low data size
+  * efficient matching algorithms (Hungarian linear assignment) and scoring (Jaccard)
+  * not very specific (features only distinguished by chemical shift axis position)
+  * alignment issue
 * ML-generated classification and/or feature extraction
- * needs training data
- * can be difficult to interpret
+  * needs training data
+  * can be difficult to interpret
 * fitted peak shapes
- * difficult optimization problem
- * laborious reference database construction
+  * difficult optimization problem
+  * laborious reference database construction
 
 ## How SAFER does it
 
