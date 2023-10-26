@@ -4,31 +4,35 @@
  <details>
  <summary>temp</summary>
  <blockquote>
+  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	This is the temp directory location, where the timestamped results directory will be written<br>
+   description<br>
   </blockquote>
   </details>
-
-  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
  </blockquote>
  </details>
 
  <details>
  <summary>lib</summary>
  <blockquote>
+  /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
- 
-  /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -38,31 +42,35 @@
  <details>
  <summary>id</summary>
  <blockquote>
+  MTBLS1<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  MTBLS1<br>
  </blockquote>
  </details>
 
  <details>
  <summary>spectrometer.frequency</summary>
  <blockquote>
+  700<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  700<br>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -72,31 +80,35 @@
  <details>
  <summary>spectral.matrix</summary>
  <blockquote>
+  /nfs/production/odonovan/nmr_staging/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
- 
-  /nfs/production/odonovan/nmr_staging/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS<br>
  </blockquote>
  </details>
 
  <details>
  <summary>lib.data</summary>
  <blockquote>
+  /nfs/production/odonovan/nmr_staging/gissmo_ref/data.list_700MHz.RDS<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
- 
-  /nfs/production/odonovan/nmr_staging/gissmo_ref/data.list_700MHz.RDS<br>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -106,28 +118,26 @@
  <details>
  <summary>half.window</summary>
  <blockquote>
+  0.06<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
- 
-  0.06<br>
  </blockquote>
  </details>
 
  <details>
  <summary>noise.percentile</summary>
  <blockquote>
+  0.99<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  0.99<br>
  </blockquote>
  </details>
 
@@ -137,27 +147,31 @@
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
- 
  </blockquote>
  </details>
 
  <details>
  <summary>rcutoff</summary>
  <blockquote>
+  0.5<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  0.5<br>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -167,59 +181,61 @@
  <details>
  <summary>correlation.r.cutoff</summary>
  <blockquote>
+  0.7<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  0.7<br>
  </blockquote>
  </details>
 
  <details>
  <summary>q</summary>
  <blockquote>
+  0.01<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  0.01<br>
  </blockquote>
  </details>
 
  <details>
  <summary>b</summary>
  <blockquote>
+  1.5<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  1.5<br>
  </blockquote>
  </details>
 
  <details>
  <summary>number.of.plots</summary>
  <blockquote>
+  250<br>
   <details>
   <summary>description</summary>
   <blockquote>
-  	description<br>
+   description<br>
   </blockquote>
   </details>
-
-  250<br>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -231,6 +247,12 @@
  <blockquote>
   -1<br>
   11<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -238,6 +260,12 @@
  <summary>min.subset</summary>
  <blockquote>
   5<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -245,6 +273,12 @@
  <summary>prom.ratio</summary>
  <blockquote>
   0.3<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -252,6 +286,12 @@
  <summary>do.clustering</summary>
  <blockquote>
   FALSE<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -262,6 +302,12 @@
   <summary>max.eps</summary>
   <blockquote>
    50<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -269,6 +315,12 @@
   <summary>minPts</summary>
   <blockquote>
    2<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -276,9 +328,21 @@
   <summary>eps.stepsize</summary>
   <blockquote>
    0.01<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -289,6 +353,12 @@
   <summary>max.plots</summary>
   <blockquote>
    600<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -296,6 +366,12 @@
   <summary>filtered.out</summary>
   <blockquote>
    TRUE<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -303,6 +379,12 @@
   <summary>filtered.features</summary>
   <blockquote>
    TRUE<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -310,12 +392,30 @@
   <summary>cleaned.clusters</summary>
   <blockquote>
    TRUE<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -326,6 +426,12 @@
  <summary>cluster.profile</summary>
  <blockquote>
   representative.feature<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -333,6 +439,12 @@
  <summary>ref.sig.SD.cutoff</summary>
  <blockquote>
   0.01<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -340,6 +452,12 @@
  <summary>max.hits</summary>
  <blockquote>
   5<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -347,6 +465,12 @@
  <summary>r.thresh</summary>
  <blockquote>
   0.8<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -354,6 +478,12 @@
  <summary>p.thresh</summary>
  <blockquote>
   0.01<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -364,6 +494,12 @@
   <summary>res.area.threshold</summary>
   <blockquote>
    0.25<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -371,6 +507,12 @@
   <summary>ppm.tol</summary>
   <blockquote>
    0.1<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -378,6 +520,12 @@
   <summary>max.backfits</summary>
   <blockquote>
    1e+08<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
@@ -385,12 +533,30 @@
   <summary>select</summary>
   <blockquote>
    random<br>
+   <details>
+   <summary>description</summary>
+   <blockquote>
+    description<br>
+   </blockquote>
+   </details>
   </blockquote>
   </details>
 
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -401,6 +567,12 @@
  <summary>ncores</summary>
  <blockquote>
   48<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -408,9 +580,21 @@
  <summary>type</summary>
  <blockquote>
   FORK<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -421,9 +605,21 @@
  <summary>enabled</summary>
  <blockquote>
   FALSE<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
@@ -434,6 +630,12 @@
  <summary>enabled</summary>
  <blockquote>
   FALSE<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -441,6 +643,12 @@
  <summary>throttle_features</summary>
  <blockquote>
   100<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
@@ -448,9 +656,21 @@
  <summary>all.outputs</summary>
  <blockquote>
   TRUE<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   description<br>
+  </blockquote>
+  </details>
  </blockquote>
  </details>
 
+ <details>
+ <summary>description</summary>
+ <blockquote>
+  description<br>
+ </blockquote>
+ </details>
 </blockquote>
 </details>
 
