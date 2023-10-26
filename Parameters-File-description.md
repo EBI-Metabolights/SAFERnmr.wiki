@@ -34,3 +34,88 @@ _Note: yaml format has some requirements:_
 * lib.data: /Users/mjudge/Documents/SAFERstuff/library_files/data.list_600MHz.RDS
   
 </details>
+
+<details>
+<summary>corrpockets:</summary>
+
+* half.window: 0.06
+* noise.percentile: 0.99
+* only.region.between: ~
+* rcutoff: 0.5
+
+</details>
+
+<details>
+<summary>storm:</summary>
+
+* correlation.r.cutoff: 0.8
+* q: 0.01
+* b: 1.5
+* number.of.plots: 250
+  
+</details>
+
+<details>
+<summary>tina:</summary>
+
+* bounds:
+* * - -1.0
+* * - 11.0
+* min.subset: 5.0
+* prom.ratio: 0.3
+* do.clustering: no
+* clustering:
+	max.eps: 50
+	minPts: 2
+	eps.stepsize: 0.01
+* plots:
+	max.plots: 600
+	filtered.out: yes
+	filtered.features: yes
+	cleaned.clusters: yes
+
+</details>
+
+<details>
+<summary>matching:</summary>
+
+* cluster.profile: representative.feature
+* ref.sig.SD.cutoff: 0.01
+* max.hits: 5
+* r.thresh: 0.8
+* p.thresh: 0.01
+* filtering:
+	res.area.threshold: 0.25
+	ppm.tol: 0.1
+	max.backfits: 5.0e+07
+	select: random
+    
+</details>
+    
+<details>
+<summary>par:</summary>
+
+
+* ncores: 48.0
+* type: FORK
+    
+</details>
+    
+  
+<details>
+<summary>galaxy:</summary>
+
+* enabled: no
+    
+</details>
+    
+  
+<details>
+<summary>debug:</summary>
+
+* enabled: no
+* throttle_features: 100
+* all.outputs: yes
+
+</details>
+    
