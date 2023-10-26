@@ -5,7 +5,12 @@
       <summary>temp</summary>
       <blockquote>
         /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -13,11 +18,15 @@
       <summary>lib</summary>
       <blockquote>
         /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -28,7 +37,12 @@
       <summary>id</summary>
       <blockquote>
         MTBLS1<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -36,11 +50,15 @@
       <summary>spectrometer.frequency</summary>
       <blockquote>
         700<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -51,7 +69,12 @@
       <summary>spectral.matrix</summary>
       <blockquote>
         /nfs/production/odonovan/nmr_staging/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -59,11 +82,15 @@
       <summary>lib.data</summary>
       <blockquote>
         /nfs/production/odonovan/nmr_staging/gissmo_ref/data.list_700MHz.RDS<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -74,7 +101,12 @@
       <summary>half.window</summary>
       <blockquote>
         0.06<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -82,14 +114,18 @@
       <summary>noise.percentile</summary>
       <blockquote>
         0.99<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
     <details>
       <summary>only.region.between</summary>
       <blockquote>
-      <p>description</p>
       </blockquote>
     </details>
 
@@ -97,11 +133,15 @@
       <summary>rcutoff</summary>
       <blockquote>
         0.5<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -112,7 +152,12 @@
       <summary>correlation.r.cutoff</summary>
       <blockquote>
         0.7<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -120,7 +165,12 @@
       <summary>q</summary>
       <blockquote>
         0.01<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -128,7 +178,12 @@
       <summary>b</summary>
       <blockquote>
         1.5<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -136,11 +191,15 @@
       <summary>number.of.plots</summary>
       <blockquote>
         250<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -151,8 +210,19 @@
       <summary>bounds</summary>
       <blockquote>
         -1<br>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
         11<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -160,7 +230,12 @@
       <summary>min.subset</summary>
       <blockquote>
         5<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -168,7 +243,12 @@
       <summary>prom.ratio</summary>
       <blockquote>
         0.3<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -176,7 +256,12 @@
       <summary>do.clustering</summary>
       <blockquote>
         FALSE<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -187,7 +272,12 @@
           <summary>max.eps</summary>
           <blockquote>
             50<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -195,7 +285,12 @@
           <summary>minPts</summary>
           <blockquote>
             2<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -203,11 +298,15 @@
           <summary>eps.stepsize</summary>
           <blockquote>
             0.01<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
-      <p>description</p>
       </blockquote>
     </details>
 
@@ -218,7 +317,12 @@
           <summary>max.plots</summary>
           <blockquote>
             600<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -226,7 +330,12 @@
           <summary>filtered.out</summary>
           <blockquote>
             TRUE<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -234,7 +343,12 @@
           <summary>filtered.features</summary>
           <blockquote>
             TRUE<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -242,15 +356,18 @@
           <summary>cleaned.clusters</summary>
           <blockquote>
             TRUE<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
-      <p>description</p>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -261,7 +378,12 @@
       <summary>cluster.profile</summary>
       <blockquote>
         representative.feature<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -269,7 +391,12 @@
       <summary>ref.sig.SD.cutoff</summary>
       <blockquote>
         0.01<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -277,7 +404,12 @@
       <summary>max.hits</summary>
       <blockquote>
         5<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -285,7 +417,12 @@
       <summary>r.thresh</summary>
       <blockquote>
         0.8<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -293,7 +430,12 @@
       <summary>p.thresh</summary>
       <blockquote>
         0.01<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -304,7 +446,12 @@
           <summary>res.area.threshold</summary>
           <blockquote>
             0.25<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -312,7 +459,12 @@
           <summary>ppm.tol</summary>
           <blockquote>
             0.1<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -320,7 +472,12 @@
           <summary>max.backfits</summary>
           <blockquote>
             1e+08<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
@@ -328,15 +485,18 @@
           <summary>select</summary>
           <blockquote>
             random<br>
-          <p>description</p>
+            <details>
+              <summary>description</summary>
+              <blockquote>
+                <p>description text goes here</p>
+              </blockquote>
+            </details>
           </blockquote>
         </details>
 
-      <p>description</p>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -347,7 +507,12 @@
       <summary>ncores</summary>
       <blockquote>
         48<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -355,11 +520,15 @@
       <summary>type</summary>
       <blockquote>
         FORK<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -370,11 +539,15 @@
       <summary>enabled</summary>
       <blockquote>
         FALSE<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
@@ -385,7 +558,12 @@
       <summary>enabled</summary>
       <blockquote>
         FALSE<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -393,7 +571,12 @@
       <summary>throttle_features</summary>
       <blockquote>
         100<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
@@ -401,11 +584,15 @@
       <summary>all.outputs</summary>
       <blockquote>
         TRUE<br>
-      <p>description</p>
+        <details>
+          <summary>description</summary>
+          <blockquote>
+            <p>description text goes here</p>
+          </blockquote>
+        </details>
       </blockquote>
     </details>
 
-  <p>description</p>
   </blockquote>
 </details>
 
