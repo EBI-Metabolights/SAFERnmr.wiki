@@ -69,7 +69,7 @@ _Note: yaml format has some requirements:_
 	minPts: 2
 	eps.stepsize: 0.01
  <details>
- <summary>plots:</summary>
+ <summary>    plots:</summary>
  
   * max.plots: 600
   * filtered.out: yes
