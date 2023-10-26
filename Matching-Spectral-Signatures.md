@@ -2,7 +2,7 @@
 
 A primary reason that annotation is difficult is that it is unclear at which level spectra, or spectral signatures of metabolites should be compared. 
 
-## Standard matching approaches:
+## Standard matching approaches
 
 Here are some 'levels' at which this could be done:
 * full-resolution spectrum, element-by-element
