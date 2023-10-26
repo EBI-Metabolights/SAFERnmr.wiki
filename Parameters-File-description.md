@@ -54,3 +54,24 @@ _Note: yaml format has some requirements:_
 * number.of.plots: 250
   
 </details>
+
+<details>
+<summary>tina:</summary>
+
+* bounds:
+* * - -1.0
+* * - 11.0
+* min.subset: 5.0
+* prom.ratio: 0.3
+* do.clustering: no
+* clustering:
+	max.eps: 50
+	minPts: 2
+	eps.stepsize: 0.01
+* plots:
+	max.plots: 600
+	filtered.out: yes
+	filtered.features: yes
+	cleaned.clusters: yes
+
+</details>
