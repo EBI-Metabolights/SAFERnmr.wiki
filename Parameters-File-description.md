@@ -11,27 +11,6 @@ _Note: yaml format has some requirements:_
 * two or more elements can be passed to a single param and interpreted as a vector, see e.g. tina: bounds
 * you can check if a file is yaml-formatted by reading it into R with yaml::yaml.load_file(). I find it useful to have an LLM like ChatGPT check them for me as well. 
 
-<details>
-<summary>dirs:</summary>
-
-* temp: /Users/mjudge/Documents/SAFERstuff/safer_runs/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
-* lib: /Users/mjudge/Documents/SAFERstuff/library_files
-
-</details>
-
-<details>
-<summary>study:</summary>
-
-* id: MTBLS395
-* spectrometer.frequency: 600.0
-
-</details>
-
-<details>
-<summary>files:</summary>
-
-* spectral.matrix: /Users/mjudge/Documents/SAFERstuff/spectral_matrices/MTBLS395_1r_cpmgpr1d.comp_spectralMatrix.RDS
-* lib.data: /Users/mjudge/Documents/SAFERstuff/library_files/data.list_600MHz.RDS
   
 ## Parameter descriptions:
 
