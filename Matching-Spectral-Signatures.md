@@ -31,7 +31,7 @@ With these features in hand, SAFER attempts to locate their most likely position
 
 Matching is not complete at that point, however. For the purpose of annotation, what most users are interested is seeing how the features extracted from the PCRSs (reference spectra) map onto their samples. Since the PCRS signal is likely to be the best representation of the true feature shape, we extract that out (we call this a 'reference-extracted feature', or 'ref-feature'), then fit that directly to the dataset spectra from which the feature was derived. Importantly, because we extracted this feature from those data already, we know the general position to which the ref-feature should be fit. For each dataset spectrum, the ref-feature fit (backfit) is locally optimized and stored. Finally, we now have a spectra matched to references using features (SMRF), which is a map between spectral points in the two datasets. 
 
-Note: this mapping is many-to-many, and should not be viewed as a declaration of 
+Note: this mapping is many-to-many, and should not be viewed as a declaration of which spectral points should in fact be compared. The idea is that, on average, the correct comparisons will ultimately outrank incorrect ones and have more 'read depth' so to speak.
 
 A final note on SATs after matching to reference spectra: these relationships are quite like ESTs or RNA-seq reads being mapped to a reference sequence. Specifically, points in complex reference spectra can be grouped empirically using SATs, as shown for this example of citrate peaks:
 <img width="549" alt="image" src="https://github.com/EBI-Metabolights/SAFER-NMR/assets/15824301/e0e87282-d8af-4b3e-8862-5868f59b70c5">
