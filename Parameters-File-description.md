@@ -1,32 +1,26 @@
 <details>
-  <summary>study</summary>
+<summary>dirs</summary>
+<blockquote>
+ <details>
+ <summary>temp</summary>
+ <blockquote>
+  <details>
+  <summary>temp</summary>
   <blockquote>
-    <details>
-      <summary>id</summary>
-      <blockquote>
-        MTBLS1<br>
-        <details>
-          <summary>description</summary>
-          <blockquote>
-            <p>description text goes here</p>
-          </blockquote>
-        </details>
-      </blockquote>
-    </details>
-
-    <details>
-      <summary>spectrometer.frequency</summary>
-      <blockquote>
-        700<br>
-        <details>
-          <summary>description</summary>
-          <blockquote>
-            <p>description text goes here</p>
-          </blockquote>
-        </details>
-      </blockquote>
-    </details>
-
+  	This is the temp directory location, where the timestamped results directory will be written<br>
   </blockquote>
-</details>
+  </details>
 
+  /Users/mjudge/Documents/ftp_ebi/pipeline_runs_new/1698286479<br>
+ </blockquote>
+ </details>
+
+ <details>
+ <summary>lib</summary>
+ <blockquote>
+  /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
+ </blockquote>
+ </details>
+
+</blockquote>
+</details>
