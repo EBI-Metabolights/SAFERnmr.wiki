@@ -716,7 +716,6 @@ A quick run (for testing purposes; change the directories for your machine):
 dirs :
  temp : /Users/mjudge/Documents/ftp_ebi/local_outputs/
  # where files will be stored on runtime (relative to working)
- lib : /Users/mjudge/Documents/ftp_ebi/gissmo
 
 study :
  id : MTBLS1
@@ -787,7 +786,6 @@ A typical run for an HPC environment with 1-2 Tb RAM and 48 cores:
 ```
 dirs:
   temp: ~/safer_runs/MTBLS1_1r_noesypr1d_spectralMatrix.RDS
-  lib: ~/gissmo_ref
 study:
   id: MTBLS1
   spectrometer.frequency: 700.0
