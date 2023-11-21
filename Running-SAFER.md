@@ -16,7 +16,7 @@ You should see the following output:
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
 
  5) Open a previously used param.yaml file or see [parameter file setup](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
-- check to make sure `tmp.dir` is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set `tmp.dir` to `…/Documents/current_run`. All runs 
+- check to make sure `tmp.dir` is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set `tmp.dir` to `…/Documents/current_run`. A timestamped directory will be created here for each run you do on the machine you're using.
 	- check that the study parameters are correct
 	- check the following are set to full filepaths on your machine:
 		- `…/lib.data.RDS`
