@@ -15,12 +15,10 @@ You should see the following output:
 
  <img width="468" alt="image" src="https://github.com/EBI-Metabolights/SAFER/assets/15824301/2bf71cd9-0dd8-456b-8730-066ce98140c1">
 
- 5) Open `param_template.yaml` or see [parameter file setup](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
-- check to make sure `tmp.dir` is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set `tmp.dir` to `…/Documents/current_run`. 
+ 5) Open a previously used param.yaml file or see [parameter file setup](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
+- check to make sure `tmp.dir` is set to a location that exists or can be created (no nested folders). For example, you want to create a directory for this run in `…/Documents` called `current_run`. Set `tmp.dir` to `…/Documents/current_run`. All runs 
 	- check that the study parameters are correct
 	- check the following are set to full filepaths on your machine:
-		- `…/lib.info.RDS`
-this file can be obtained from: http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/gissmo_lib.info.RDS 
 		- `…/lib.data.RDS`
 this file should match your dataset spectrometer frequency as closely as possible, and can be pulled from our list of GISSMO slices here:
 http://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/ 
