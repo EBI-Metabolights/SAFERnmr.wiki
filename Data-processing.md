@@ -11,4 +11,4 @@ as well as basic processing steps such as:
 -	rough normalization – do NOT use scaled data. Calculations include mean-centering when appropriate.
 -	remove NA values and check for columns of all-zero values. Fill with noise if need be. 
 
-The spectral matrix provided to SAFER should be an .RDS file containing a matrix, the first row of which is the vector of chemical shift (ppm) values corresponding to each spectral point (the columns of the matrix). Each additional row is the spectral intensity values for a sample.
+The spectral matrix provided to SAFER should be an .RDS file containing a matrix, the first row of which is the vector of chemical shift (ppm) values corresponding to each spectral point (the columns of the matrix). Each additional row is the spectral intensity values for a sample. Sample names can be provided as rownames, if desired.
