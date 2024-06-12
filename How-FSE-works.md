@@ -39,7 +39,7 @@ Compound features are more specific and are in fact rooted in structural informa
 
 ## Some solutions
 
-* [STOCSY]() gives us a continuous likelihood that spectral points belong together. We might just peak-pick a STOCSY's covariance profile, but this is disrupted by misalignments, overlap, etc.
+* [STOCSY](https://github.com/EBI-Metabolights/SAFERnmr/wiki/STOCSY) gives us a continuous likelihood that spectral points belong together. We might just peak-pick a STOCSY's covariance profile, but this is disrupted by misalignments, overlap, etc.
 * [STORM]() can refine a STOCSY by selecting the spectra which have the signature of interest. However, it attempts to optimize for a whole signature, and often requires prior knowledge of a signature to work well.
 * While correlation thresholding in STOCSY-based approaches can be highly subjective, there are a few things to keep in mind:
   1) identifying a threshold which works for all peaks is often difficult, but locally this can be easier.
