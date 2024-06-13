@@ -1,4 +1,4 @@
-When trying to computationally identify signatures in complex data, the first approach is typically Statistical TOtal Correlation SpectroscopY (STOCSY). The idea here is to simulate a TOCSY experiment:
+When trying to computationally identify signatures in complex data, the first approach is typically Statistical TOtal Correlation SpectroscopY ([STOCSY](https://pubs.acs.org/doi/pdf/10.1021/ac048630x)). The idea here is to simulate a TOCSY experiment:
 
 TOCSY
 - uses magnetization transfer to probe 1H peak interactions within a spin system
