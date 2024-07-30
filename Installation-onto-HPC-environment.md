@@ -76,10 +76,10 @@ You could then run the the above in SLURM with something like `sbatch --output=/
 
 We have had good success running SAFER on NMRBox, and recommend trying that as well. The latest docker/singularity images can be built with:
  
-`singularity pull docker://mtbls/safer
+```singularity pull docker://mtbls/safer
 singularity exec safer_latest.sif R
 devtools::document('path/to/local/safer/repo')
-pipeline(params_loc = '…/param_template.yaml')`
+pipeline(params_loc = '…/param_template.yaml')```
 browse_evidence('path_data_directory')
 
 ***
