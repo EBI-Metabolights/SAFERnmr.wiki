@@ -74,6 +74,13 @@ Rscript -e "rm()"
 You could then run the the above in SLURM with something like `sbatch --output=/slurm_output/log.txt /path/to/that/script.sh`
 
 
+We have had good success running SAFER on NMRBox, and recommend trying that as well. The latest docker/singularity images can be built with:
+ 
+`singularity pull docker://mtbls/safer`
+`singularity exec safer_latest.sif R`
+`devtools::document('path/to/local/safer/repo')`
+`pipeline(params_loc = '…/param_template.yaml')`
+browse_evidence('path_data_directory')
 
 ***
 If you are getting stuck running SAFER in a HPC workload manager then feel free to raise an issue here on github, open a discussion here on github or email me directly at cmartin@ebi.ac.uk
