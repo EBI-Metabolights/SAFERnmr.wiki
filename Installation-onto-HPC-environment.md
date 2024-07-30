@@ -79,9 +79,9 @@ We have had good success running SAFER on NMRBox, and recommend trying that as w
 ```singularity pull docker://mtbls/safer
 singularity exec safer_latest.sif R
 devtools::document('path/to/local/safer/repo')
-pipeline(params_loc = '…/param_template.yaml')```
+pipeline(params_loc = '…/param_template.yaml')
 browse_evidence('path_data_directory')
-
+```
 ***
 If you are getting stuck running SAFER in a HPC workload manager then feel free to raise an issue here on github, open a discussion here on github or email me directly at cmartin@ebi.ac.uk
 ***
