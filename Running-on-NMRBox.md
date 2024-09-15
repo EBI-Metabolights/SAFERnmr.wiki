@@ -1,6 +1,7 @@
 ## Running on [NMRBox](https://nmrbox.nmrhub.org/)
 
-We have had good success running SAFER on NMRBox, and recommend trying that as well. The latest docker/singularity images can be built with:
+We have had good success running SAFER on NMRBox, and recommend trying it as it's pretty fast. 
+
 We maintain a [Docker Image](https://hub.docker.com/r/mtbls/safer) from which a Singularity Image is built on your workspace (it will remain there, so only need to run the first time, or when updating):
 
 ```
