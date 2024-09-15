@@ -73,6 +73,7 @@ Rscript -e "rm()"
 ```
 You could then run the the above in SLURM with something like `sbatch --output=/slurm_output/log.txt /path/to/that/script.sh`
 
+## Running on [NMRBox](https://nmrbox.nmrhub.org/)
 
 We have had good success running SAFER on NMRBox, and recommend trying that as well. The latest docker/singularity images can be built with:
  
