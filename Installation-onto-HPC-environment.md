@@ -74,6 +74,7 @@ Rscript -e "rm()"
 You could then run the the above in SLURM with something like `sbatch --output=/slurm_output/log.txt /path/to/that/script.sh`
 
 ## Running on [NMRBox](https://nmrbox.nmrhub.org/)
+We have had good success [running SAFER on NMRBox](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Running-on-NMRBox), and recommend trying that as well.
 
 ***
 If you are getting stuck running SAFER in a HPC workload manager then feel free to raise an issue here on github, open a discussion here on github or email me directly at cmartin@ebi.ac.uk
