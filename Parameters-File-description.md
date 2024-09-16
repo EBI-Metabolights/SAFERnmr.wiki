@@ -786,6 +786,9 @@ par :
  ncores : 2  # number of cores to use for parallelized matching; could set to: !expr parallel:detectCores() - 1
  type : FORK  # what type of parallel process ("FORK" or "PSOCK"; see parallel::makeCluster documentation). Most parallel operations have now been converted to mclapply, so this primarily affects the matching loops.
 
+opts:
+  npoints: 32000
+
 galaxy:
   enabled: FALSE
 
@@ -850,6 +853,8 @@ matching:
 par:
   ncores: 48.0
   type: FORK
+opts:
+  npoints: 32000
 galaxy:
   enabled: no
 debug:
