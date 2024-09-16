@@ -172,6 +172,9 @@ Next, open an R session in the terminal:
 ```
 singularity exec safer_latest.sif R
 ```
+You should see something like this: 
+<img width="818" alt="image" src="https://github.com/user-attachments/assets/b4e3e60b-2d96-450d-8e98-db5620cc1c23">
+
 Load the R package in the R session. Recall your Github clone path from above and replace 'path/to/local/safer/repo' with that. Run the command in the terminal - this makes all the SAFER functions available:
 ```
 devtools::document('path/to/local/safer/repo')
