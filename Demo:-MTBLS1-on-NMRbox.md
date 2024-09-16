@@ -104,22 +104,37 @@ debug:
 ``` 
 </details>
 
-The main things to pay attention to here are: 
-- filepaths
-    - `dirs:`
-          `temp` (this is where the results file will be written to for this run. The results will be an automatically named directory in the provided location)
-    - `files:`
-          - `spectral.matrix` (this is your MTBLS1 data file)
-          - `lib.data` (this is your GISSMO library file)
-- other parameters
-    - `storm: correlation.r.cutoff` (0.8 is usually okay. Avoid going lower than 0.7.)
-    - `matching:` 
-          - `r.thresh` 0.8 is usually okay. Avoid going lower than 0.7.
-          - `filtering:`
-              - `ppm.tol` (ppm tolerance for matches; 0.1 ppm = +/- 0.1 ppm)
-              - `max.backfits` (raising this gives better results, but requires more compute. Keep this around 10^5 - 10^7 for starters)
-    - `par: ncores` (this is the number of CPUs to parallelize across. On NMRbox, 16 is usually okay. If you have more compute, you can raise to get roughly linear time savings, but RAM demands will increase as well.)
-    - `opts: npoints` (this is the number of points to interpolate the data to. Some datasets have way more spectral points than needed, like 64k or 128k. 32k is usually enough, and reducing this results in big time savings. Going below 16k is not recommended). 
+## Key Parameters to Pay Attention To
+
+#### Filepaths
+- **dirs:**
+  - `temp`:  
+    This is where the results file will be written to for this run. The results will be in an automatically named directory in the provided location.
+  
+- **files:**
+  - `spectral.matrix`:  
+    This is your MTBLS1 data file.
+  - `lib.data`:  
+    This is your GISSMO library file.
+
+#### Other Parameters
+- **storm: correlation.r.cutoff**  
+  0.8 is usually okay. Avoid going lower than 0.7.
+  
+- **matching:**
+  - `r.thresh`:  
+    0.8 is usually okay. Avoid going lower than 0.7.
+  - **filtering:**
+    - `ppm.tol`:  
+      PPM tolerance for matches; 0.1 ppm = +/- 0.1 ppm.
+    - `max.backfits`:  
+      Raising this gives better results, but requires more compute. Keep this around 10^5 - 10^7 for starters.
+
+- **par: ncores**  
+  This is the number of CPUs to parallelize across. On NMRbox, 16 is usually okay. If you have more compute, you can increase the number for roughly linear time savings, but RAM demands will increase as well.
+
+- **opts: npoints**  
+  This is the number of points to interpolate the data to. Some datasets have way more spectral points than needed, like 64k or 128k. 32k is usually enough, and reducing this results in big time savings. Going below 16k is not recommended.
 
 Make sure you change `username` to your actual username. You can either create this file on NMRbox, or make locally and add to NMRbox:
 params_saferDemo.yaml -> username/Documents/safer/params
