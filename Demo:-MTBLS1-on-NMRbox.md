@@ -190,3 +190,5 @@ And visualize your results on the NMRbox browser or download the results directo
 ```
 browse_evidence('path_data_directory')
 ```
+
+You will see an address reported in the terminal. Copy it and paste into the browser on NMRbox (you won't have to do this if running locally).
