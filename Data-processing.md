@@ -1,5 +1,8 @@
 ## Preprocessing and processing
 
+What kind of data can be used?
+- For now, SAFER uses [1D NMR data](https://github.com/EBI-Metabolights/SAFERnmr/wiki/What-data-can-be-used%3F)
+
 While SAFER avoids traditional alignment and peakpicking methods, it does require that spectra have undergone basic 1D NMR pre-processing, including:
 -	zero filling
 -	line broadening (may not be as important)
