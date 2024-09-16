@@ -12,10 +12,10 @@ or
 
 If you just want a walk-through of the pipline parts, see the following pages:
 
-Data preparation
-Feature Extraction
-Matching
-Backfitting
-Scoring
-Using Results
+[Data preparation](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Data-processing)
+[Feature Extraction](https://github.com/EBI-Metabolights/SAFERnmr/wiki/How-FSE-works)
+[Matching](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Matching-Spectral-Signatures)
+[Backfitting]()
+[Scoring]()
+[Using Results]()
 
