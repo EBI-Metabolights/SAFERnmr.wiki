@@ -629,6 +629,22 @@ _Note: yaml format has some requirements:_
 </details>
 
 <details>
+<summary>opts</summary>
+<blockquote>
+ <details>
+ <summary>npoints</summary>
+ <blockquote>
+  32000<br>
+  <details>
+  <summary>description</summary>
+  <blockquote>
+   Since NMR spectra often contain far more spectral points than necessary, a lot of compute is duplicated and wasted. This is the number of spectral points to interpolate both the dataset and library spectra to in order to save time. < 16k is not recommended, as significant peak shape information loss occurs. Currently, a basic linear interpolation is used.<br>
+  </blockquote>
+  </details>
+ </blockquote>
+ </details>
+
+<details>
 <summary>galaxy</summary>
 <blockquote>
  <details>
