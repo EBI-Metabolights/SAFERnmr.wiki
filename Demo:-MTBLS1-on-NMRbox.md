@@ -40,7 +40,9 @@ For this run, paste the following into a text file called params_saferDemo.yaml:
 <details>
 <summary>params_saferDemo.yaml</summary>
 <blockquote>
+
 ```
+
 dirs:
   temp: /home/nmrbox/username/Documents/safer/results
 study:
@@ -97,8 +99,9 @@ debug:
   enabled: no
   throttle_features: 100
   all.outputs: yes
+
 ``` 
-<br>
+</details>
 
 
 params_saferDemo.yaml
