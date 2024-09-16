@@ -106,18 +106,18 @@ debug:
 
 The main things to pay attention to here are: 
 - filepaths
-    - dirs: 
-          temp  (this is where the results file will be written to for this run. The results will be an automatically named directory in the provided location)
-    - files:
-          spectral.matrix (this is your MTBLS1 data file)
-          lib.data (this is your GISSMO library file)
+    - `dirs:`
+          `temp` (this is where the results file will be written to for this run. The results will be an automatically named directory in the provided location)
+    - `files:`
+          - `spectral.matrix` (this is your MTBLS1 data file)
+          - `lib.data` (this is your GISSMO library file)
 - other parameters
     - `storm: correlation.r.cutoff` (0.8 is usually okay. Avoid going lower than 0.7.)
     - `matching:` 
-          `r.thresh` 0.8 is usually okay. Avoid going lower than 0.7.
-          `filtering:`
-              `ppm.tol (ppm tolerance for matches; 0.1 ppm = +/- 0.1 ppm)`
-              `max.backfits` (raising this gives better results, but requires more compute. Keep this around 10^5 - 10^7 for starters)
+          - `r.thresh` 0.8 is usually okay. Avoid going lower than 0.7.
+          - `filtering:`
+              - `ppm.tol (ppm tolerance for matches; 0.1 ppm = +/- 0.1 ppm)`
+              - `max.backfits` (raising this gives better results, but requires more compute. Keep this around 10^5 - 10^7 for starters)
     - `par: ncores` (this is the number of CPUs to parallelize across. On NMRbox, 16 is usually okay. If you have more compute, you can raie to get roughly linear time savings, but RAM demands will increase as well.)
     - `opts: npoints` (this is the number of points to interpolate the data to. Some datasets have way more spectral points than needed, like 64k or 128k. 32k is usually enough, and reducing this results in big time savings. Going below 16k is not recommended). 
 
