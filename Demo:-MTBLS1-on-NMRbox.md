@@ -144,4 +144,49 @@ params_saferDemo.yaml -> username/Documents/safer/params
 
 *Check to make sure the filepaths in your params file on NMRbox actually correspond to the directories things will be read from/written to!*
 
+## Clone the Github onto NMRbox
+
+In the top left corner, click this icon:
+
+Select Accessories:
+
+Search for Github Desktop:
+
+> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. 
+Follow the steps [here](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Cloning-Github-repository#the-safer-way)
+
+Record the path to your clone of the github repo on NMRbox.
+
 ## Build the singularity image from the available Docker image
+
+We maintain a [Docker Image](https://hub.docker.com/r/mtbls/safer) from which a Singularity Image is built on your workspace (it will remain there, so only need to run the first time, or when updating):
+
+Open the Terminal Emulator in your NMRbox workspace.
+
+Type: 
+```
+singularity pull docker://mtbls/safer
+```
+Next, open an R session in the terminal:
+
+```
+singularity exec safer_latest.sif R
+```
+Load the R package in the R session. Recall your Github clone path from above and replace 'path/to/local/safer/repo' with that. Run the command in the terminal - this makes all the SAFER functions available:
+```
+devtools::document('path/to/local/safer/repo')
+```
+> Note: it is normal to see a couple warnings at this point. 
+
+## Run the pipeline 
+
+Almost done! Run the pipeline command (assuming your parameter file is set up and saved!):
+```
+pipeline(params_loc = '…/param_template.yaml')
+```
+
+## Looking at the results:
+And visualize your results on the NMRbox browser or download the results directory, unzip, start the R session, rebuild the package, and run locally.):
+```
+browse_evidence('path_data_directory')
+```
