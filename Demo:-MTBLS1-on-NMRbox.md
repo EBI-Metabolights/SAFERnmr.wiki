@@ -180,12 +180,12 @@ Load the R package in the R session. Recall your Github clone path from above an
 devtools::document('path/to/local/safer/repo')
 ```
 > Note: it is normal to see a couple warnings at this point. 
-
-## Run the pipeline 
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd">## Run the pipeline 
 
 Almost done! Run the pipeline command (assuming your parameter file is set up and saved!):
 ```
-pipeline(params_loc = '…/param_template.yaml')
+pipeline(params_loc = '/home/nmrbox/username/Documents/safer/params/params_saferDemo.yaml')
+
 ```
 
 ## Looking at the results:
