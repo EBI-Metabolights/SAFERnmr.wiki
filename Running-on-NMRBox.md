@@ -12,7 +12,7 @@ Next, open an R session in the terminal:
 ```
 singularity exec safer_latest.sif R
 ```
-Build the R package in the R session. This makes all the SAFER functions available:
+Load the R package in the R session. This makes all the SAFER functions available:
 ```
 devtools::document('path/to/local/safer/repo')
 ```
