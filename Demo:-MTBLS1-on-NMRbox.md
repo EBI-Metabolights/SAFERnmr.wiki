@@ -136,10 +136,12 @@ Key Parameters to Pay Attention To
 - `opts: npoints` 
   This is the number of points to interpolate the data to. Some datasets have way more spectral points than needed, like 64k or 128k. 32k is usually enough, and reducing this results in big time savings. Going below 16k is not recommended.
 
+> [More info on parameters](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
+
 Make sure you change `username` to your actual username. You can either create this file on NMRbox, or make locally and add to NMRbox:
 params_saferDemo.yaml -> username/Documents/safer/params
 
 
 *Check to make sure the filepaths in your params file on NMRbox actually correspond to the directories things will be read from/written to!*
 
-## Check 
+## Build the singularity image from the available Docker image
