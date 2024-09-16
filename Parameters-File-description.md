@@ -643,6 +643,8 @@ _Note: yaml format has some requirements:_
   </details>
  </blockquote>
  </details>
+</blockquote>
+</details>
 
 <details>
 <summary>galaxy</summary>
