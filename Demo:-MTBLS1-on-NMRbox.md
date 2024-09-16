@@ -37,15 +37,18 @@ MTBLS1_1r_noesypr1d_spectralMatrix.RDS -> username/Documents/safer/matrices
 ## Prepare your parameters file
 
 For this run, paste the following into a text file called params_saferDemo.yaml:
+<details>
+<summary>params_saferDemo.yaml</summary>
+<blockquote>
 ```
 dirs:
-  temp: /home/nmrbox/mjudge/Documents/safer/results
+  temp: /home/nmrbox/username/Documents/safer/results
 study:
   id: MTBLS1
   spectrometer.frequency: 700.0
 files:
-  spectral.matrix: /home/nmrbox/mjudge/Documents/safer/matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS
-  lib.data: /home/nmrbox/mjudge/Documents/safer/libraries/data.list_700MHz.RDS
+  spectral.matrix: /home/nmrbox/username/Documents/safer/matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS
+  lib.data: /home/nmrbox/username/Documents/safer/libraries/data.list_700MHz.RDS
 corrpockets:
   half.window: 0.06
   noise.percentile: 0.99
@@ -94,6 +97,8 @@ debug:
   enabled: no
   throttle_features: 100
   all.outputs: yes
-```
+``` 
+<br>
+
 
 params_saferDemo.yaml
