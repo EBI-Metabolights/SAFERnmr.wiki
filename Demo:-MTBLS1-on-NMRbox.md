@@ -107,11 +107,11 @@ debug:
 Key Parameters to Pay Attention To
 
 #### Filepaths
-- dirs:**
+- `dirs`:
   - `temp`:  
     This is where the results file will be written to for this run. The results will be in an automatically named directory in the provided location.
   
-- files:
+- `files`:
   - `spectral.matrix`:  
     This is your MTBLS1 data file.
   - `lib.data`:  
@@ -121,7 +121,7 @@ Key Parameters to Pay Attention To
 - `storm: correlation.r.cutoff`: 
   0.8 is usually okay. Avoid going lower than 0.7.
   
-- matching:
+- `matching`:
   - `r.thresh`:  
     0.8 is usually okay. Avoid going lower than 0.7.
   - `filtering:`
