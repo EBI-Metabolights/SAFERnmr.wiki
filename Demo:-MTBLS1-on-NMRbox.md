@@ -193,6 +193,7 @@ And visualize your results on the NMRbox browser or download the results directo
 ```
 browse_evidence('path_data_directory')
 ```
+<img width="786" alt="image" src="https://github.com/user-attachments/assets/fd335613-0ab1-4ea3-9ba7-65d97aee4ee1">
 
 You will see an address reported in the terminal. Copy it and paste into the browser on NMRbox (you won't have to do this if running locally).
 
