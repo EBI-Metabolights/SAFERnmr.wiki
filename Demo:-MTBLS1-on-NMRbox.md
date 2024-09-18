@@ -195,6 +195,8 @@ browse_evidence('path_data_directory')
 ```
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/fd335613-0ab1-4ea3-9ba7-65d97aee4ee1">
 
-You will see an address reported in the terminal. Copy it and paste into the browser on NMRbox (you won't have to do this if running locally).
+You will see an address reported in the terminal. Highlight, right click, and select "Open Link" (you won't have to do this if running locally).
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/e854e3e8-1a09-4927-8ff2-6c6be518603d">
 
-Find the evidence for citrate: 
+You should see the results viewer like this:
+<img width="1215" alt="image" src="https://github.com/user-attachments/assets/72421aa5-d194-4374-93bd-b43455193778">
