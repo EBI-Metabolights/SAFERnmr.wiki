@@ -189,9 +189,15 @@ If you want to use the most current version of the repository on any branch (ins
 
 </details>
 
-> Note: it is normal to see a couple warnings at this point. 
-<img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd">## Run the pipeline 
+<details>
+<summary>It is normal to see a couple warnings at this point.</summary>
+<blockquote>
 
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd"> 
+
+</details>
+
+## Run the pipeline
 Almost done! Run the pipeline command (assuming your parameter file is set up and saved!):
 ```
 pipeline(params_loc = '/home/nmrbox/username/Documents/safer/params/params_saferDemo.yaml')
