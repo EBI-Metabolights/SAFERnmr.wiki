@@ -14,8 +14,17 @@ singularity exec safer_latest.sif R
 ```
 Load the R package in the R session. This makes all the SAFER functions available:
 ```
-devtools::document('path/to/local/safer/repo')
+library(SAFERnmr)
 ```
+<details>
+<summary>Note:</summary>
+<blockquote>
+
+If you want to use the most current version of the repository on any branch (instead of using the Docker version), you can do so by calling 
+`devtools::document('path/to/local/safer/repo')` instead of `library(SAFERnmr)`
+
+</details>
+
 Finally, run the pipeline command (assuming your parameter file is set up and saved!):
 ```
 pipeline(params_loc = '…/param_template.yaml')
