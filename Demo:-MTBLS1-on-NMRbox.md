@@ -221,3 +221,9 @@ You will see an address reported in the terminal. Highlight, right click, and se
 You should see the results viewer like this:
 
 <img width="1215" alt="image" src="https://github.com/user-attachments/assets/72421aa5-d194-4374-93bd-b43455193778">
+
+Finally, to get better resolution, you can click the icon in the upper left corner and type to search 'Resolution Changer', and select:
+
+<img width="562" alt="image" src="https://github.com/user-attachments/assets/6eb41641-fd4c-4501-b9a7-c0fe51b36060">
+
+The dimensions can then be increased. 
