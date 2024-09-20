@@ -226,4 +226,6 @@ Finally, to get better resolution, you can click the icon in the upper left corn
 
 <img width="562" alt="image" src="https://github.com/user-attachments/assets/6eb41641-fd4c-4501-b9a7-c0fe51b36060">
 
-The dimensions can then be increased. 
+The dimensions can then be increased:
+
+<img width="329" alt="image" src="https://github.com/user-attachments/assets/8993c306-9176-4c25-aab7-70a503a1815c">
