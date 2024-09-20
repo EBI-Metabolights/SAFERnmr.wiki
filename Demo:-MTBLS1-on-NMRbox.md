@@ -181,7 +181,7 @@ Load the R package in the R session. Recall your Github clone path from above an
 library(SAFERnmr)
 ```
 <details>
-<summary>Note:</summary>
+<summary>Using a current branch directly from Github:</summary>
 <blockquote>
 
 If you want to use the most current version of the repository on any branch (instead of using the Docker version), you can do so by calling 
@@ -205,14 +205,19 @@ pipeline(params_loc = '/home/nmrbox/username/Documents/safer/params/params_safer
 ```
 
 ## Looking at the results:
-And visualize your results on the NMRbox browser or download the results directory, unzip, start the R session, rebuild the package, and run locally.):
+
+Visualize your results on the NMRbox browser or download the results directory, unzip, start the R session, rebuild the package, and run locally.):
+
 ```
 browse_evidence('path_data_directory')
 ```
+
 <img width="786" alt="image" src="https://github.com/user-attachments/assets/fd335613-0ab1-4ea3-9ba7-65d97aee4ee1">
 
 You will see an address reported in the terminal. Highlight, right click, and select "Open Link" (you won't have to do this if running locally).
+
 <img width="280" alt="image" src="https://github.com/user-attachments/assets/e854e3e8-1a09-4927-8ff2-6c6be518603d">
 
 You should see the results viewer like this:
+
 <img width="1215" alt="image" src="https://github.com/user-attachments/assets/72421aa5-d194-4374-93bd-b43455193778">
