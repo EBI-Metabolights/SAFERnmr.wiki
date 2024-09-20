@@ -176,9 +176,18 @@ You should see something like this:
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/b4e3e60b-2d96-450d-8e98-db5620cc1c23">
 
 Load the R package in the R session. Recall your Github clone path from above and replace 'path/to/local/safer/repo' with that. Run the command in the terminal - this makes all the SAFER functions available:
+
 ```
-devtools::document('path/to/local/safer/repo')
+library(SAFERnmr)
 ```
+<details>
+<summary>Note:</summary>
+<blockquote>
+
+If you want to use the most current version of the repository on any branch (instead of using the Docker version), you can do so by calling 
+`devtools::document('path/to/local/safer/repo')` instead of `library(SAFERnmr)`
+
+</details>
 > Note: it is normal to see a couple warnings at this point. 
 <img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd">## Run the pipeline 
 
