@@ -222,10 +222,25 @@ You should see the results viewer like this:
 
 <img width="1215" alt="image" src="https://github.com/user-attachments/assets/72421aa5-d194-4374-93bd-b43455193778">
 
-Finally, to get better resolution, you can click the icon in the upper left corner and type to search 'Resolution Changer', and select:
+To get better resolution, you can click the icon in the upper left corner and type to search 'Resolution Changer', and select:
 
 <img width="562" alt="image" src="https://github.com/user-attachments/assets/6eb41641-fd4c-4501-b9a7-c0fe51b36060">
 
 The dimensions can then be increased:
 
 <img width="329" alt="image" src="https://github.com/user-attachments/assets/8993c306-9176-4c25-aab7-70a503a1815c">
+
+Search for your metabolite of interest (click the , or browse the heatmap to see high-scoring metabolites. The heatmap shows the score for each metabolite (rows) in each sample (columns). Clicking a point on the heatmap selects that metabolite. 
+> Note: Click and drag to draw a box for zooming/selecting. If you click and drag directly horizontal, only the horizontal axis will be zoomed. Same for the vertical axis. A tutorial on zooming/selecting on a plotly chart can be found [here](https://plotly.com/chart-studio-help/zoom-pan-hover-controls/). 
+
+Once a metabolite is selected from the search bar or heatmap, the metabolite reference spectrum will be displayed in the left upper left panel, and the sample-specific scores will be plotted in the lower right panel. First, horizontal zoom to include all reference peaks (or peaks of interest. Then use the selection box to select the peaks. Next, in the scores plot, use the selection tool to select one or more high-scoring samples. The default is to display in the lower left panel the positions on the reference spectrum where features matched. There are buttons to toggle between the two currently available plot types: Features on Reference (shows the alignment of features to the reference region being displayed), and Ref-Features on Samples (shows the matched reference regions, fit to your dataset spectra).
+
+To download the data, I find it easiest to right click the dataset in your results directory, select Create Archive (to zip the directory), then use the following rsync command to update a local directory on your machine to match the zip files on the NMRbox directory. 
+
+'''
+rsync -avz --progress --include '*/' --include '*.zip' --exclude '*' <mjudge@arsenic.nmrbox.org:~/Documents/safer/results/> <mymachine/.../pipeline_runs_new>
+
+'''
+
+> Note: Remove the <> and replace with your directories. 
+
