@@ -238,6 +238,7 @@ Once a metabolite is selected from the search bar or heatmap, the metabolite ref
 To download the data, I find it easiest to right click the dataset in your results directory, select Create Archive (to zip the directory), then use the following rsync command to update a local directory on your machine to match the zip files on the NMRbox directory. 
 
 '''
+
 rsync -avz --progress --include '*/' --include '*.zip' --exclude '*' <username@element.nmrbox.org:~/Documents/safer/results/> <mymachine/.../pipeline_runs_new>
 
 '''
