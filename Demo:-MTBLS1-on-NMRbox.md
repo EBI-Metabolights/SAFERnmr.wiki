@@ -131,8 +131,11 @@ debug:
 ``` 
 </details>
 
-Key Parameters to Pay Attention To
+<details>
+<summary>Key Parameters to Pay Attention To</summary>
+<blockquote>
 
+```
 #### Filepaths
 - `dirs`:
   - `temp`:  
@@ -163,6 +166,9 @@ Key Parameters to Pay Attention To
 - `opts: npoints` 
   This is the number of points to interpolate the data to. Some datasets have way more spectral points than needed, like 64k or 128k. 32k is usually enough, and reducing this results in big time savings. Going below 16k is not recommended.
 
+```
+
+</details>
 > [More info on parameters](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
 
 Make sure you change `username` to your actual username. You can either create this file on NMRbox, or make locally and add to NMRbox:
