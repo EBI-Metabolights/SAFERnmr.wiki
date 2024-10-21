@@ -148,11 +148,11 @@ params_saferDemo.yaml -> username/Documents/safer/params
 
 In the top left corner, click this icon:
 
-<img width="145" alt="image" src="https://github.com/user-attachments/assets/aa0701b0-30d6-4c79-a3b5-9aa0dd7708cb"
+<img width="145" alt="image" src="https://github.com/user-attachments/assets/aa0701b0-30d6-4c79-a3b5-9aa0dd7708cb">
 
 Search for Github Desktop:
 
-<img width="415" alt="image" src="https://github.com/user-attachments/assets/50067ea8-11cd-4d65-8002-277c1b208021"
+<img width="415" alt="image" src="https://github.com/user-attachments/assets/50067ea8-11cd-4d65-8002-277c1b208021">
 
 >> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. <img width="630" alt="image" src="https://github.com/user-attachments/assets/3cac8583-b0e2-41d4-a985-6787166726c9">
 
