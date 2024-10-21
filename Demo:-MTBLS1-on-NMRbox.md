@@ -161,11 +161,10 @@ Search for Github Desktop:
 <summary>image</summary>
 <blockquote>
 
-<img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd"> 
+<img width="630" alt="image" src="https://github.com/user-attachments/assets/3cac8583-b0e2-41d4-a985-6787166726c9">
 
 </details>
 
-<img width="630" alt="image" src="https://github.com/user-attachments/assets/3cac8583-b0e2-41d4-a985-6787166726c9">
 
 Follow the steps [here](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Cloning-Github-repository#the-safer-way)
 
