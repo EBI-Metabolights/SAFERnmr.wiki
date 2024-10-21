@@ -167,6 +167,7 @@ debug:
 
 
 </details>
+
 > [More info on parameters](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)
 
 Make sure you change `username` to your actual username. You can either create this file on NMRbox, or make locally and add to NMRbox:
