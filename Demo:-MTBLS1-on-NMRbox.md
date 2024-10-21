@@ -142,7 +142,7 @@ Make sure you change `username` to your actual username. You can either create t
 params_saferDemo.yaml -> username/Documents/safer/params
 
 
-*Check to make sure the filepaths in your params file on NMRbox actually correspond to the directories things will be read from/written to!*
+*Check to make sure the filepaths in your params file on NMRbox actually correspond to the directories things will be read from/written to! A good practice is to always copy the paths directly from the file browser or terminal to avoid typos etc.*
 
 ## Clone the Github onto NMRbox
 
