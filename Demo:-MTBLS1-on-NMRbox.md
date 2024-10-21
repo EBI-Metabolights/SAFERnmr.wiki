@@ -147,10 +147,15 @@ params_saferDemo.yaml -> username/Documents/safer/params
 ## Clone the Github onto NMRbox
 
 In the top left corner, click this icon:
+
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/aa0701b0-30d6-4c79-a3b5-9aa0dd7708cb">Select Accessories:
 
 Search for Github Desktop:
-<img width="415" alt="image" src="https://github.com/user-attachments/assets/50067ea8-11cd-4d65-8002-277c1b208021">> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. 
+
+<img width="415" alt="image" src="https://github.com/user-attachments/assets/50067ea8-11cd-4d65-8002-277c1b208021"
+
+>> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. 
+
 Follow the steps [here](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Cloning-Github-repository#the-safer-way)
 
 Record the path to your clone of the github repo on NMRbox.
