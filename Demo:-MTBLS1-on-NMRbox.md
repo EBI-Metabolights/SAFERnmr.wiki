@@ -1,3 +1,14 @@
+## What this accomplishes
+
+This demo is meant to get you up and running with SAFER (Spectral Annotation by Feature Extraction and Recovery) on NMRbox so you can annotate your studies on Metabolights, but a few quick steps will allow you to run just about any standard 1H1D dataset with > ~ 10 samples. It takes you from a basic spectral matrix, through parameter file and NMRBox environment setup, running the R pipeline, and browsing the results. 
+
+At the end, you'll have: 
+- a working parameter file
+- extracted and quantified, statistically supported features
+- predicted locations of the features in both reference and dataset spectra
+
+Before we start, thanks to Chris Esselman of Art Edison's Lab at University of Georgia for helping us get this running on NMRbox! We are continuously developing SAFER, and appreciate your patience and reporting should you encounter bugs or want to suggest features. Collabs are welcome. 
+
 ## Prepare your data
 
 The data we'll be using is from Salek et al. (2007) which compares human urine (Type 2 Diabetes vs. control, male and female). 
