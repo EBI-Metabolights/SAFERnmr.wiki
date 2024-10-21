@@ -45,6 +45,22 @@ Upload/transfer the files above into the following locations on your NMRbox work
 data.list_700MHz.RDS -> username/Documents/safer/libraries
 MTBLS1_1r_noesypr1d_spectralMatrix.RDS -> username/Documents/safer/matrices
 
+<details>
+<summary>Using VNC Viewer file transfer</summary>
+<img width="913" alt="image" src="https://github.com/user-attachments/assets/4634a42b-eaeb-43ca-a6ce-1efea528710b">
+<img width="661" alt="image" src="https://github.com/user-attachments/assets/e46d33d7-cc40-41c6-84f9-51382e062a1e">
+
+Click "Send files...". A file selector window will open on your machine. Select the file to upload, hit Enter. Then the following will show up on NMRBox: 
+<img width="562" alt="image" src="https://github.com/user-attachments/assets/cae363fd-16c0-4c69-b233-517dcb7bed44">
+
+Note the "Fetch files to..." field in the window. You can change this. Currently, it's going to the active file browser folder on Box. 
+
+<img width="780" alt="image" src="https://github.com/user-attachments/assets/94616ccf-3e0d-4a8c-a164-6cbdd934c2ba">
+
+Move to ./matrices. 
+
+</details>
+
 ## Prepare your parameters file
 
 For this run, paste the following into a text file called params_saferDemo.yaml:
