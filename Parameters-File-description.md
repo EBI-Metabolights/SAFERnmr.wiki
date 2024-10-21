@@ -32,19 +32,6 @@ _Note: yaml format has some requirements:_
  </details>
 
  <details>
- <summary>lib</summary>
- <blockquote>
-  /nfs/production/odonovan/nmr_staging/gissmo_ref<br>
-  <details>
-  <summary>description</summary>
-  <blockquote>
-   The local directory from where reference library files are stored.<br>
-  </blockquote>
-  </details>
- </blockquote>
- </details>
-
- <details>
  <summary>description</summary>
  <blockquote>
   Top-level filepaths for the pipeline.<br>
