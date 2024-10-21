@@ -206,7 +206,7 @@ Record the path to your clone of the github repo on NMRbox.
 
 We maintain a [Docker Image](https://hub.docker.com/r/mtbls/safer) from which a Singularity Image is built on your workspace (it will remain there, so only need to run the first time, or when updating):
 
-Open the Terminal Emulator in your NMRbox workspace.
+Open the Terminal Emulator in your NMRbox workspace (home folder).
 
 Type: 
 ```
