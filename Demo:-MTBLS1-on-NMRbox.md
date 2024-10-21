@@ -154,7 +154,18 @@ Search for Github Desktop:
 
 <img width="415" alt="image" src="https://github.com/user-attachments/assets/50067ea8-11cd-4d65-8002-277c1b208021">
 
->> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. <img width="630" alt="image" src="https://github.com/user-attachments/assets/3cac8583-b0e2-41d4-a985-6787166726c9">
+>> Note: if prompted for a keyring, just hit 'Cancel'. Github will still open. 
+</details>
+
+<details>
+<summary>image</summary>
+<blockquote>
+
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/01d61d1d-7402-4333-b6e4-1ab2c77813bd"> 
+
+</details>
+
+<img width="630" alt="image" src="https://github.com/user-attachments/assets/3cac8583-b0e2-41d4-a985-6787166726c9">
 
 Follow the steps [here](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Cloning-Github-repository#the-safer-way)
 
