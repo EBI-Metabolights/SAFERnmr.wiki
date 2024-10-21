@@ -12,7 +12,7 @@ Before we start, thanks to Chris Esselman of Art Edison's Lab at University of G
 ## Prepare your data
 
 The data we'll be using is from Salek et al. (2007) which compares human urine (Type 2 Diabetes vs. control, male and female). 
-It is available under study name MTBLS1 [here](https://www.ebi.ac.uk/metabolights/editor/MTBLS1/descriptors). However, we have processed the data for use in SAFER. There were several data types submitted for this study; we will use [noesypr1d 1r files](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS) (i.e. processed in Topspin). 
+It is available under study name MTBLS1 [here](https://www.ebi.ac.uk/metabolights/editor/MTBLS1/descriptors). However, we have processed the data for use in SAFER. There were several data types submitted for this study; we will use [noesypr1d 1r files](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/spectral_matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS) (i.e. processed in Topspin). It has  ~130 spectra, plenty of pH-induced peak shifting, and some overlapped regions as well. Additionally, it has author-submitted annotations that we can check later. 
 
 ## Get your reference library file
 
