@@ -7,7 +7,7 @@ At the end, you'll have:
 - extracted and quantified, statistically supported features
 - predicted locations of the features in both reference and dataset spectra
 
-_Before we start, thanks to Chris Esselman of Art Edison's Lab at University of Georgia for helping us get this running on NMRbox! We are continuously developing SAFER, and appreciate your patience and reporting should you encounter bugs or want to suggest features. Collabs are welcome. _
+_Before we start, thanks to Chris Esselman of Art Edison's Lab at University of Georgia for helping us get this running on NMRbox! We are continuously developing SAFER, and appreciate your patience and reporting should you encounter bugs or want to suggest features. Collabs are welcome._
 
 ## Prepare your data
 
