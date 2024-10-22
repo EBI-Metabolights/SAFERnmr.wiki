@@ -78,18 +78,18 @@ For this run, paste the following into a text file called params_saferDemo.yaml:
 ```
 
 dirs:
-  temp: /home/nmrbox/username/Documents/safer/results
+  temp: /home/nmrbox/mjudge/Documents/safer/results
 study:
   id: MTBLS1
   spectrometer.frequency: 700.0
 files:
-  spectral.matrix: /home/nmrbox/username/Documents/safer/matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS
-  lib.data: /home/nmrbox/username/Documents/safer/libraries/data.list_700MHz.RDS
+  spectral.matrix: /home/nmrbox/mjudge/Documents/safer/matrices/MTBLS1_1r_noesypr1d_spectralMatrix.RDS
+  lib.data: /home/nmrbox/mjudge/Documents/safer/libraries/data.list_700MHz_mtbls1_annots.RDS
 corrpockets:
   half.window: 0.06
   noise.percentile: 0.99
   only.region.between: ~
-  rcutoff: 0.5
+  rcutoff: 0.7
 storm:
   correlation.r.cutoff: 0.8
   q: 0.01
@@ -109,9 +109,9 @@ tina:
   nfeats: 10000
   plots:
     max.plots: 600
-    filtered.out: yes
-    filtered.features: yes
-    cleaned.clusters: yes
+    filtered.out: no
+    filtered.features: no
+    cleaned.clusters: no
 matching:
   cluster.profile: representative.feature
   ref.sig.SD.cutoff: 0.01
