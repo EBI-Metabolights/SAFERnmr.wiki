@@ -216,12 +216,12 @@ Open the Terminal Emulator in your NMRbox workspace (home folder).
 
 Type: 
 ```
-singularity pull docker://mtbls/safer-nmr:main-15ae0072-20241022
+singularity pull docker://mtbls/safer-nmr:latest
 ```
 Next, open an R session in the terminal:
 
 ```
-singularity exec safer-nmr_main-15ae0072-20241022.sif R
+singularity exec safer-nmr_latest.sif R
 ```
 You should see something like this: 
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/b4e3e60b-2d96-450d-8e98-db5620cc1c23">
