@@ -39,7 +39,7 @@ Make the following folders
 
 Opening terminal from your home screen, and running the command 
 
-`mkdir -p Documents/safer/{results,params,matrices,libraries}` 
+```mkdir -p Documents/safer/{results,params,matrices,libraries}```
 
 will accomplish this.
 
