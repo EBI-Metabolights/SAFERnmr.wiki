@@ -16,7 +16,7 @@ It is available under study name MTBLS1 [here](https://www.ebi.ac.uk/metabolight
 
 ## Get your reference library file
 
-SAFER requires a specifically formatted reference library file. (Note: it is simple to make for any spectra, but beyond the scope here). We'll use the GISSMO 700 MHz simulated database slice, [data.list_700MHz.RDS](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/data.list_700MHz.RDS) for this run, since MTBLS1 was collected at ~700 MHz. 
+SAFER requires a specifically formatted reference library file. (Note: it is simple to make for any spectra, but beyond the scope here). We'll use the GISSMO 700 MHz simulated database slice, [data.list_700MHz_mtbls1_annots.RDS](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/mariana/gissmo_ref/data.list_700MHz_mtbls1_annots.RDS) for this run, since MTBLS1 was collected at ~700 MHz. 
 
 ## Set up your directories in NMRbox:
 
@@ -48,7 +48,7 @@ This makes it easy to loop through results, params, etc., and so my input files 
 ## Add your data so it's accessible
 
 Upload/transfer the files above into the following locations on your NMRbox workspace:
-data.list_700MHz.RDS -> username/Documents/safer/libraries
+data.list_700MHz_mtbls1_annots.RDS -> username/Documents/safer/libraries
 MTBLS1_1r_noesypr1d_spectralMatrix.RDS -> username/Documents/safer/matrices
 
 <details>
