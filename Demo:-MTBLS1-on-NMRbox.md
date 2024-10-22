@@ -38,7 +38,9 @@ Make the following folders
 ```
 
 Opening terminal from your home screen, and running the command 
+
 `mkdir -p Documents/safer/{results,params,matrices,libraries}` 
+
 will accomplish this.
 
 This makes it easy to loop through results, params, etc., and so my input files can easily be reused. However, there is a lot of flexibility in where things come from/go depending on how you set up the paths in your parameters file (see below or [here](https://github.com/EBI-Metabolights/SAFERnmr/wiki/Parameters-File-description)).
