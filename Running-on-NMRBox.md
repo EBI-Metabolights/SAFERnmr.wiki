@@ -11,7 +11,7 @@ singularity pull docker://mtbls/safer-nmr
 Next, open an R session in the terminal:
 
 ```
-singularity exec safer_latest.sif R
+singularity exec safer-nmr_latest.sif R
 
 ```
 Load the R package in the R session. This makes all the SAFER functions available:
